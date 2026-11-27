@@ -44,6 +44,9 @@ export default defineConfig(async () => {
   const { cloudflare } = await import("@cloudflare/vite-plugin");
 
   return {
+    define: {
+      "process.env.NAFSHORDI_REVIEW_DRAFTS": JSON.stringify(process.env.NAFSHORDI_REVIEW_DRAFTS === "1" ? "1" : "0"),
+    },
     server: isCodexSeatbeltSandbox
       ? { watch: { useFsEvents: false, usePolling: true } }
       : undefined,

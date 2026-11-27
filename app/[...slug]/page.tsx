@@ -185,7 +185,7 @@ function ResearchPage() {
         <span className="dashboard-thumb" aria-hidden="true"><span className="dashboard-thumb-title">BIG MYSTERIES</span><span className="dashboard-thumb-chart dashboard-thumb-chart-one"><i /><i /><i /><i /></span><span className="dashboard-thumb-chart dashboard-thumb-chart-two"><i /><i /><i /></span><span className="dashboard-thumb-axis" /></span>
         <span className="dashboard-card-copy"><strong>Explore the Big Mysteries dashboard</strong><span>Interactive survey explorer ↗</span></span>
       </a>
-      <p className="notice">Updated in July 2026 from current research profiles and the recent publication record. The figures are selected illustrations from the preserved research archive.</p>
+      <p className="notice">Updated in October 2026 from current research profiles and the recent publication record. The figures are selected illustrations from the preserved research archive.</p>
       <h2>Research directions</h2>
       <p>I work on astrophysics, cosmology, and the physics of gravity, with a particular interest in observational hints that can address fundamental questions.</p>
       <div className="research-feature-grid">
@@ -225,7 +225,7 @@ function PeoplePage() {
     <div className="content-page">
       <h2>Current members</h2>
       <div className="people-grid">{currentPeople.map((person) => <PersonCard key={person.name} person={person} />)}</div>
-      <p className="notice">Group roles were last reviewed in July 2026. Some external profiles do not expose stable portrait files; those entries use initials until a preferred portrait is supplied. New members, departures, projects, and destinations will be reconfirmed in the monthly group update.</p>
+      <p className="notice">Personnel updates added in October 2026. Some external profiles do not expose stable portrait files; those entries use initials until a preferred portrait is supplied. New members, departures, projects, and destinations will be reconfirmed in the monthly group update.</p>
       <h2>Former group members</h2>
       <div className="people-grid">{alumniPeople.map((person) => <PersonCard key={person.name} person={person} />)}</div>
       <p className="notice">These cards combine the original historical roster with completed and withdrawn student/postdoctoral records from the long CV. Current and in-progress people remain in the current-members section. Please send corrections or updated photographs; uncertain details are labelled rather than guessed.</p>
@@ -250,7 +250,7 @@ function PublicationsPage() {
           const authorLine = publication.authors.length > 10
             ? `${publication.authors.slice(0, 10).join(", ")} + ${publication.authors.length - 10} collaborators`
             : publication.authors.join(", ");
-          return <li key={`${publication.arxiv_id ?? publication.doi ?? publication.title}-${publication.date}`}>
+          return <li id={publication.arxiv_id ? `paper-${publication.arxiv_id}` : undefined} key={`${publication.arxiv_id ?? publication.doi ?? publication.title}-${publication.date}`}>
             {publication.url ? <a className="publication-title" href={publication.url} target="_blank" rel="noreferrer">{publication.title} ↗</a> : <strong className="publication-title">{publication.title}</strong>}
             <p>{authorLine}</p>
             <div className="publication-meta"><span>{publication.journal || (publication.status === "forthcoming" ? "Forthcoming" : "Preprint")}</span>{publication.arxiv_url ? <a href={publication.arxiv_url} target="_blank" rel="noreferrer">arXiv</a> : null}{publication.doi_url ? <a href={publication.doi_url} target="_blank" rel="noreferrer">DOI</a> : null}</div>
@@ -268,8 +268,8 @@ function TalksPage() {
     <PageHero title="Talks & outreach"><p>Lectures, seminars, interviews, writing, and public conversation about cosmology and fundamental physics.</p></PageHero>
     <div className="content-page">
       <h2>Recent talks</h2>
-      <p className="notice">Each recent entry is transcribed from its title slide and opens the specific PDF deck.</p>
-      <ul className="talk-archive-list talk-recent-list">{recentTalks.map((talk) => <li className="talk-archive-entry" key={talk.href}><time>{talk.date}</time><div><a href={talk.href} target="_blank" rel="noreferrer" aria-label={`Open link for ${talk.title}`}>{talk.title} ↗</a><p>{talk.venue}</p><span className="talk-file-type">{talk.linkLabel ?? "PDF deck"}</span></div></li>)}</ul>
+      <p className="notice">Recent entries link to the relevant event page or presentation deck.</p>
+      <ul className="talk-archive-list talk-recent-list">{recentTalks.map((talk) => <li className="talk-archive-entry" key={talk.href}><time>{talk.date}</time><div><a href={talk.href} target="_blank" rel="noreferrer" aria-label={`Open ${talk.linkLabel?.toLowerCase() ?? "PDF deck"} for ${talk.title}`}>{talk.title} ↗</a><p>{talk.venue}</p><span className="talk-file-type">{talk.linkLabel ?? "PDF deck"}</span></div></li>)}</ul>
       <h2 id="historical-talks">Historical talks & recordings</h2>
       <p>The historical archive uses the same record style and retains direct links to slides, recordings, and event pages. YouTube recordings are shown with thumbnails when the original archive supplied them.</p>
     </div>
@@ -303,6 +303,10 @@ function BattleOfBigBangPage() {
           <p>{battleOfBigBang.description}</p>
           <div className="profile-links">{battleOfBigBang.links.map((link) => <a href={link.href} key={link.href} target="_blank" rel="noreferrer">{link.label} ↗</a>)}</div>
         </div>
+      </section>
+      <section aria-labelledby="translation-updates">
+        <h2 id="translation-updates">More translations — stay tuned</h2>
+        <p>Watch this space for news about {battleOfBigBang.translationUpdates.slice(0, -1).join(", ")}, and {battleOfBigBang.translationUpdates.at(-1)} translations. Publisher and release details will be added as they become available.</p>
       </section>
       <section>
         <h2>Reviews and coverage</h2>
@@ -373,7 +377,7 @@ function CvPage() {
   return <>
     <PageHero title="Curriculum vitae"><p>A public, regularly reviewed account of research, appointments, teaching, talks, and service.</p></PageHero>
     <div className="content-page">
-      <p className="notice">These public PDFs omit private information and are reviewed alongside the monthly website update.</p>
+      <p className="notice">Updated 30 October 2026. The short CV is a one-page overview; the full academic CV includes the current group, complete scholarly record, supervision history, and presentations. These public PDFs omit private information.</p>
       <div className="cv-downloads">
         <a className="button" href="/downloads/niayesh-afshordi-cv.pdf" target="_blank" rel="noreferrer">Open CV <span>Short public CV · PDF</span></a>
         <a className="button button-outline" href="/downloads/niayesh-afshordi-academic-cv.pdf" target="_blank" rel="noreferrer">Open full CV <span>Long academic CV · PDF</span></a>
@@ -400,6 +404,25 @@ function LegacyPage({ entry }: { entry: Entry }) {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }): Promise<Metadata> {
   const { slug } = await params;
   const path = `/${slug.join("/")}/`;
+  const article = writingPosts.find(post => post.path === path);
+  const sharing = {
+    "dark-energy-or-a-glitch-in-gravity": { description: "DESI, dark energy and a cosmic glitch: CMB-only predictions, a model-conditioned gravity result, and the tests still needed.", image: "cosmic-glitch-figure-2", height: 840 },
+    "what-can-the-primordial-spectrum-tell-us": { description: "How cosmological assumptions affect primordial-spectrum constraints, and how conditional future CMB forecasts could test competing models.", image: "primordial-spectrum-figure-2", height: 1140 },
+    "giving-the-big-bounce-a-local-description": { description: "Niayesh Afshordi and Kristina Giesel's local cuscuton representation of the homogeneous loop quantum cosmology bounce, with its assumptions and limits.", image: "lqc-bounce-ellipse", height: 820 },
+  };
+  const card = article && sharing[article.slug as keyof typeof sharing];
+  if (article && card) {
+    const url = `https://nafshordi.com${path}`;
+    const image = `https://nafshordi.com/images/writing/${card.image}.png`;
+    return {
+      title: `${article.title} | Niayesh Afshordi`, description: card.description,
+      alternates: { canonical: url },
+      openGraph: { type: "article", title: article.title, description: card.description, url,
+        siteName: "Niayesh Afshordi", publishedTime: article.date,
+        images: [{ url: image, width: 1200, height: card.height, alt: article.title }] },
+      twitter: { card: "summary_large_image", title: article.title, description: card.description, images: [image] },
+    };
+  }
   if (path === "/2026/09/22/where-could-inflation-begin/") {
     const title = "Where Could Inflation Begin?";
     const description = "Niayesh Afshordi explains a new quadratic-gravity inflation result with Ruolin Liu, its testable CMB predictions, and its open questions.";

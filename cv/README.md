@@ -3,6 +3,20 @@
 This directory contains the privacy-safe source used for the PDFs published on
 the website.
 
+The current maintained sources are the nine `.tex` files in this directory.
+Synchronize these sources and both built PDFs to `My Job Applications/Public CV`,
+with the short and long PDFs also copied to `My Job Applications/CV.pdf` and
+`CV_long.pdf`. Reconcile newer changes at either location before copying. Legacy
+`ccv-public-record.tex` and slide inventories are historical inputs, not a reason
+to overwrite later corrections in the maintained sources.
+
+The 30 October 2026 audit matched all 156 unique arXiv author-feed identifiers
+against `publications.tex` and `data/publications.json` (162 scholarly records).
+The long CV contains the complete publication and supervision/presentation
+record; the one-page short CV names the current group and links recent papers
+and talks to their full records. Personnel corrections supplied by the owner
+take precedence over older institutional profiles.
+
 - `professional-record.tex` is generated from the already privacy-screened
   professional record. It intentionally stops before the stale publication
   section.

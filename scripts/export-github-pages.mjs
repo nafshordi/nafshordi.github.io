@@ -9,6 +9,18 @@ const outputRoot = path.resolve(process.argv[2] || path.join(projectRoot, "githu
 const workerPath = path.join(projectRoot, "dist/server/index.js");
 const clientPath = path.join(projectRoot, "dist/client");
 const entriesPath = path.join(projectRoot, "data/wordpress-content.json");
+const reviewMode = process.argv.includes("--review-drafts");
+const release = JSON.parse(await readFile(path.join(projectRoot, "data/writing-release.json"), "utf8"));
+if (release.approved_paths.some(route => !release.draft_paths.includes(route))) throw new Error("Unknown approved Writing route");
+if (reviewMode && !outputRoot.startsWith(path.join(projectRoot, "drafts") + path.sep)) {
+  throw new Error("Review exports must remain inside the private drafts directory");
+}
+const allowedExportDestination = outputRoot === path.join(projectRoot, "github-pages")
+  || (outputRoot.startsWith(path.join(projectRoot, "drafts") + path.sep)
+    && ["preview", "preview-revised", "production-check"].includes(path.basename(outputRoot)));
+if (!allowedExportDestination) {
+  throw new Error("Unsafe export destination: use github-pages or a named preview/production-check directory under drafts");
+}
 
 const fixedRoutes = [
   "/",
@@ -22,6 +34,7 @@ const fixedRoutes = [
   "/updates/",
   "/cv/",
   "/archive/",
+  ...(reviewMode ? release.draft_paths : release.approved_paths),
   "/2026/09/22/where-could-inflation-begin/",
   "/2026/09/21/remembering-rafael-sorkin-fqxi/",
   "/2026/08/01/do-physicists-have-faith/",
@@ -54,6 +67,34 @@ function outputFileForRoute(route) {
 const entries = JSON.parse(await readFile(entriesPath, "utf8"));
 const routes = [...new Set([...fixedRoutes, ...entries.map((entry) => entry.path)])];
 
+const workerUrl = pathToFileURL(workerPath);
+workerUrl.searchParams.set("github-pages-export", `${Date.now()}`);
+const { default: worker } = await import(workerUrl.href);
+const env = {
+  ASSETS: {
+    fetch: async () => new Response("Not found", { status: 404 }),
+  },
+};
+const ctx = {
+  waitUntil() {},
+  passThroughOnException() {},
+};
+
+// Check mode and direct-route protection BEFORE replacing any export directory.
+const home = await worker.fetch(new Request("https://nafshordi.github.io/"), env, ctx);
+const homeHtml = await home.text();
+const expectedMode = reviewMode ? "review" : "production";
+if (home.status !== 200 || !homeHtml.includes(`name="nafshordi-build-mode" content="${expectedMode}"`)) {
+  throw new Error(`Build/export mode mismatch: expected ${expectedMode}; rebuild with the corresponding flag`);
+}
+if (!reviewMode) {
+  for (const route of release.draft_paths.filter(route => !release.approved_paths.includes(route))) {
+    const response = await worker.fetch(new Request(new URL(route.replace(/\/$/, ""), "https://nafshordi.github.io")), env, ctx);
+    if (response.status !== 404) throw new Error(`Unapproved route is accessible: ${route} (${response.status})`);
+    if (homeHtml.includes(route)) throw new Error(`Homepage exposes unapproved route: ${route}`);
+  }
+}
+
 await rm(outputRoot, { recursive: true, force: true });
 await mkdir(outputRoot, { recursive: true });
 await cp(clientPath, outputRoot, {
@@ -68,19 +109,6 @@ await cp(clientPath, outputRoot, {
   },
 });
 
-const workerUrl = pathToFileURL(workerPath);
-workerUrl.searchParams.set("github-pages-export", `${Date.now()}`);
-const { default: worker } = await import(workerUrl.href);
-const env = {
-  ASSETS: {
-    fetch: async () => new Response("Not found", { status: 404 }),
-  },
-};
-const ctx = {
-  waitUntil() {},
-  passThroughOnException() {},
-};
-
 for (const route of routes) {
   const requestRoute = route === "/" ? route : route.replace(/\/+$/, "");
   const response = await worker.fetch(
@@ -93,9 +121,13 @@ for (const route of routes) {
   if (response.status !== 200) {
     throw new Error(`Export failed for ${route}: HTTP ${response.status}`);
   }
+  const html = staticHtml(await response.text());
+  if (!reviewMode && release.draft_paths.some(draft => !release.approved_paths.includes(draft) && html.includes(draft))) {
+    throw new Error(`Exported listing/link exposes an unapproved Writing route: ${route}`);
+  }
   const filePath = outputFileForRoute(route);
   await mkdir(path.dirname(filePath), { recursive: true });
-  await writeFile(filePath, staticHtml(await response.text()), "utf8");
+  await writeFile(filePath, html, "utf8");
 }
 
 const stylesheet = (await readdir(path.join(outputRoot, "assets"))).find((name) =>
@@ -111,4 +143,4 @@ await writeFile(path.join(outputRoot, "404.html"), notFound, "utf8");
 await writeFile(path.join(outputRoot, ".nojekyll"), "", "utf8");
 await writeFile(path.join(outputRoot, "CNAME"), "nafshordi.com\n", "utf8");
 
-console.log(JSON.stringify({ output: outputRoot, routes: routes.length }, null, 2));
+console.log(JSON.stringify({ output: outputRoot, mode: expectedMode, routes: routes.length, unapprovedRoutesProtected: !reviewMode }, null, 2));

@@ -1,3 +1,5 @@
+import { isWritingVisible } from "./writing-release";
+
 export const researchFeatures = [
   {
     id: "quantum-black-holes",
@@ -37,6 +39,8 @@ export const researchFeatures = [
     caption: "A visual summary of how primordial physics is tested with the cosmic sky.",
     archiveHref: "/welcome/research/early-universe-cosmology/",
     papers: [
+      { year: "2026", title: "A Cuscuton Representation of the Loop Quantum Cosmology Bounce", href: "https://arxiv.org/abs/2609.35222" },
+      { year: "2026", title: "Current and Future Constraints on the Primordial Power Spectrum", href: "https://arxiv.org/abs/2609.35964" },
       { year: "2026", title: "Gauss–Bonnet running and the de Sitter saddle of quadratic gravity inflation", href: "https://arxiv.org/abs/2609.24912" },
       { year: "2025", title: "Ultraviolet completion of the Big Bang in quadratic gravity", href: "https://arxiv.org/abs/2510.18733" },
       { year: "2017", title: "Constraining holographic cosmology using Planck data", href: "https://arxiv.org/abs/1703.05385" },
@@ -52,6 +56,7 @@ export const researchFeatures = [
     caption: "The geometric picture of effective Cuscuton theory: a stack of non-identical spatial branes, adapted from the paper.",
     archiveHref: "/welcome/research/modified-gravity-and-the-cosmological-constant-problem/",
     papers: [
+      { year: "2026", title: "Is DESI Seeing Dynamical Dark Energy, or a Cosmic Glitch in Gravity?", href: "https://arxiv.org/abs/2609.40176" },
       { year: "2024", title: "A cosmic glitch in gravity", href: "https://arxiv.org/abs/2311.03028" },
       { year: "2024", title: "A glitch in gravity: cosmic Lorentz violation from fiery Big Bang to glacial heat death", href: "https://arxiv.org/abs/2412.09568" },
       { year: "2023", title: "Effective Cuscuton Theory", href: "https://arxiv.org/abs/2312.06066" },
@@ -235,15 +240,6 @@ export const currentPeople: GroupMember[] = [
     verification: "Please confirm the project description.",
   },
   {
-    name: "Yusuke Manita",
-    role: "Postdoctoral researcher",
-    years: "2024–2026",
-    research: "Cosmology and related observational probes of fundamental physics.",
-    destination: "Perimeter Institute.",
-    image: "/images/yusuke-manita.png",
-    profileHref: "https://perimeterinstitute.ca/people/yusuke-manita",
-  },
-  {
     name: "Batia Friedman-Shaw",
     role: "PhD student (co-supervised)",
     years: "2023–present",
@@ -251,6 +247,33 @@ export const currentPeople: GroupMember[] = [
     destination: "Perimeter Institute and University of Waterloo.",
     image: "/images/batia-friedman-shaw.jpg",
     profileHref: "https://batia.me/",
+  },
+  {
+    name: "Noni Hajatri",
+    role: "Undergraduate researcher",
+    years: "Current",
+    research: "Richness–mass relation of galaxy clusters, working with Alice Chen and Lammim Ahad.",
+    destination: "University of Waterloo.",
+    image: "/images/noni-hajatri.png",
+    profileHref: "https://www.linkedin.com/in/noni-hajatri-7b19a4266/",
+  },
+  {
+    name: "Annika Cheng",
+    role: "Undergraduate researcher",
+    years: "Current",
+    research: "Tidal disruption events, working with Shokoufe Faraji.",
+    destination: "University of Waterloo.",
+    image: "/images/annika-cheng.png",
+    profileHref: "https://www.linkedin.com/in/annika-cheng/",
+  },
+  {
+    name: "Owen Roth",
+    role: "Undergraduate researcher",
+    years: "Current",
+    research: "Modified gravity in binary black hole mergers.",
+    destination: "University of Waterloo.",
+    image: "/images/owen-roth.png",
+    profileHref: "https://www.linkedin.com/in/owen-roth-777400271/",
   },
 ];
 
@@ -264,12 +287,12 @@ const cvAlumniAdditions: GroupMember[] = [
   { name: "Alex Dominic Raul Brisebois", role: "Bachelor’s Honours researcher", years: "2024–2025", research: "Clustering in action–angle space.", destination: "PhD student, University of Toronto.", image: "/images/alex-brisebois.png", profileHref: "https://www.astro.utoronto.ca/people/directory-all-a-z/name/alexander-brisebois/" },
   { name: "Arad Nasiri", role: "Postdoctoral researcher", years: "2023–2025", research: "Stochastic dark matter and covariant Brownian motion.", destination: "Postdoctoral Fellow, University of New Brunswick.", image: "/images/online/arad-nasiri.jpg", profileHref: "https://www.linkedin.com/in/arad-nasiri-927aa8174/" },
   { name: "Everett Avison Patterson", role: "Doctoral researcher", years: "2023–2024", research: "Accelerated detectors in superposed spacetimes.", destination: "PhD student, University of Waterloo.", image: "/images/everett-patterson.png", profileHref: "https://www.linkedin.com/in/everett-a-patterson/" },
-  { name: "Johanna Borissova", role: "Doctoral researcher", years: "2022–2025", research: "Scale invariance at the core of quantum black holes.", destination: "Research Assistant, Imperial College London.", image: "/images/johanna-borissova.png", profileHref: "https://inspirehep.net/authors/2695118?ui-citation-summary=true" },
+  { name: "Johanna Borissova", role: "Doctoral researcher", years: "2022–2025", research: "Scale invariance at the core of quantum black holes.", destination: "Postdoctoral Fellow, Imperial College London.", image: "/images/johanna-borissova.png", profileHref: "https://inspirehep.net/authors/2695118?ui-citation-summary=true" },
   { name: "Jungjoon Leo Kim", role: "Doctoral researcher", years: "2022–2024", research: "Dark sirens and particle astrophysics.", destination: "Postdoctoral Fellow, York University.", image: "/images/online/leo-kim.png", profileHref: "https://jlkim.github.io/" },
   { name: "Alex Krolewski", role: "Postdoctoral researcher", years: "2023–2024", research: "Doppler bias and large-scale structure.", destination: "Research Scientist, California Institute of Technology.", image: "/images/online/alex-krolewski.jpg", profileHref: "https://uwaterloo.ca/astrophysics-centre/former-wca-members" },
   { name: "Jerome Quintin", role: "Postdoctoral researcher", years: "2023–2025", research: "Quadratic gravity in cosmology and black holes.", destination: "Assistant Professor, ÉTS, and Visiting Fellow, McGill University.", image: "/images/online/jerome-quintin.jpg", profileHref: "https://jerome-quintin.github.io/about/" },
   { name: "Farbod Hassani", role: "Postdoctoral researcher", years: "2022–2024", research: "Dynamical friction with cosmic neutrinos.", destination: "Researcher, Institute of Theoretical Astrophysics, University of Oslo.", image: "/images/online/farbod-hassani.jpg", profileHref: "https://nva.sikt.no/research-profile/1251577" },
-  { name: "Maria Mylova", role: "Postdoctoral researcher", years: "2021–2025", research: "The thermal Big Bang and effective Cuscuton theory.", destination: "Project Researcher, Kavli IPMU.", image: "/images/online/maria-mylova.jpg", profileHref: "https://orcid.org/0000-0003-1772-7014" },
+  { name: "Maria Mylova", role: "Postdoctoral researcher", years: "2021–2025", research: "The thermal Big Bang and effective Cuscuton theory.", destination: "Institute for Basic Science (IBS), South Korea.", image: "/images/online/maria-mylova.jpg", profileHref: "https://orcid.org/0000-0003-1772-7014" },
   { name: "Farnik Nikakhtar", role: "Postdoctoral researcher", years: "2020–2024", research: "Clustering in action–angle space.", destination: "YCAA Postdoctoral Fellow, Yale University.", image: "/images/online/farnik-nikakhtar.jpg", profileHref: "https://physics.yale.edu/people/farnik-nikakhtar" },
   { name: "Xitai (John) Yin", role: "Undergraduate researcher", years: "2023–2024", research: "Black holes in quantum gravity.", destination: "MSc Physics — Quantum Technology, University of Waterloo (class of 2025).", profileHref: "https://ca.linkedin.com/in/xitai-yin", verification: "Please confirm Xitai’s current role after the 2025 MSc and provide a preferred portrait." },
   { name: "Shafika Olalekan Koiki", role: "Undergraduate researcher", years: "2021", research: "COVID forecasting and online dashboard development.", destination: "Former group member.", image: "/media/2021/04/image-13.png", profileHref: "https://uwaterloo.ca/astrophysics-centre/news/modeling-mysteries-universe-closer-home", verification: "Please confirm Shafika’s current role and preferred profile." },
@@ -311,6 +334,15 @@ const cvAlumniAdditions: GroupMember[] = [
 ];
 
 export const alumniPeople: GroupMember[] = [
+  {
+    name: "Yusuke Manita",
+    role: "Postdoctoral researcher",
+    years: "2024–2026",
+    research: "Cosmology and related observational probes of fundamental physics.",
+    destination: "Former group member.",
+    image: "/images/yusuke-manita.png",
+    profileHref: "https://perimeterinstitute.ca/people/yusuke-manita",
+  },
   {
     name: "Conner Dailey",
     role: "PhD researcher",
@@ -669,7 +701,22 @@ export const recentTalks = [
 
 export const talksArchiveUrl = "/talks/#historical-talks";
 
-export const recentUpdates = [
+const allRecentUpdates = [
+  {
+    date: "October 2026",
+    title: "A Field That Never Waves, for a Universe That Bounces",
+    href: "/2026/10/12/giving-the-big-bounce-a-local-description/",
+  },
+  {
+    date: "October 2026",
+    title: "Sharper Eyes to see Universe's First Instant",
+    href: "/2026/10/08/what-can-the-primordial-spectrum-tell-us/",
+  },
+  {
+    date: "October 2026",
+    title: "Does the Universe Run on a Different G?",
+    href: "/2026/10/05/dark-energy-or-a-glitch-in-gravity/",
+  },
   {
     date: "September 2026",
     title: "Where Could Inflation Begin?",
@@ -702,6 +749,8 @@ export const recentUpdates = [
   },
 ];
 
+export const recentUpdates = allRecentUpdates.filter(item => isWritingVisible(item.href));
+
 export const battleOfBigBang = {
   title: "Battle of the Big Bang",
   subtitle: "The New Tales of Our Cosmic Origins",
@@ -714,9 +763,11 @@ export const battleOfBigBang = {
     { label: "Amazon.ca", href: "https://www.amazon.ca/dp/0226830470" },
     { label: "Audiobook details", href: "https://rbmediaglobal.com/audiobook/9798318515187/" },
     { label: "Spanish edition — Qué hubo antes del Big Bang", href: "https://www.casadellibro.com/ebook-que-hubo-antes-del-big-bang-ebook/9791388075490/18524681" },
-    { label: "Polish edition — Bitwa o Wielki Wybuch (pre-order)", href: "https://helion.pl/ksiazki/bitwa-o-wielki-wybuch-jak-naprawde-powstal-wszechswiat-niayesh-afshordi-phil-halper%2Cbiwiwy.htm" },
+    { label: "Polish edition — Bitwa o Wielki Wybuch", href: "https://helion.pl/ksiazki/bitwa-o-wielki-wybuch-jak-naprawde-powstal-wszechswiat-niayesh-afshordi-phil-halper%2Cbiwiwy.htm" },
   ],
+  translationUpdates: ["Korean", "Chinese", "Czech", "Hungarian", "Persian"],
   reviews: [
+    { label: "PBS Books — Uncovered: Popular Science, with Niayesh Afshordi and Phil Halper (October 13, 2026)", href: "https://www.pbsbooks.org/event/popular-science-from-cosmic-origins-to-everyday-discovery-uncovered/" },
     { label: "The Wall Street Journal review — A Question of Origins", href: "https://www.wsj.com/public/resources/documents/e3nmpymJpO50ZWvNOXUk-WSJNewsPaper-8-7-2025.pdf" },
     { label: "The Wall Street Journal — Five Best: Cosmic Origins and Endings (publisher excerpt)", href: "https://press.uchicago.edu/ucp/books/book/chicago/B/bo244963115.html" },
     { label: "Smithsonian Magazine — Ten Best Science Books of 2025", href: "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2025-180987773/" },
@@ -729,6 +780,7 @@ export const battleOfBigBang = {
     { label: "Popular Science Books", href: "https://popsciencebooks.blogspot.com/2025/06/battle-of-big-bang-niayesh-afshordi-and.html" },
   ],
   interviews: [
+    { date: "October 13, 2026", title: "PBS Books Uncovered — Popular Science: From Cosmic Origins to Everyday Discovery", href: "https://www.youtube.com/watch?v=VghD7dPKNao" },
     { date: "June 2026", title: "Audiobook Preview — Google Play Books", href: "https://www.youtube.com/watch?v=ybBwC_Nd1rc&t=2113s" },
     { date: "November 2025", title: "Harvard Science Book Talk", href: "https://www.youtube.com/watch?v=6UmxNlC7oAk&t=1580s", thumbnail: "/images/niayesh-afshordi-hero.png" },
     { date: "June 2025", title: "What Really Happened During the Big Bang? — Royal Institution", href: "https://youtu.be/Tx0net82eTo" },
@@ -754,7 +806,30 @@ export const externalProfiles = [
   { label: "Mathematics Genealogy", href: "https://www.mathgenealogy.org/id.php?id=84888" },
 ];
 
-export const recentMediaCoverage = [
+export const recentMediaCoverage: ReadonlyArray<{
+  year: string; title: string; detail: string; href: string; image?: string; youtubeId?: string;
+}> = [
+  {
+    year: "2026",
+    title: "PBS Books: Battle of the Big Bang on Uncovered",
+    detail: "Niayesh Afshordi and Phil Halper discuss competing ideas about cosmic origins on Uncovered: Popular Science: From Cosmic Origins to Everyday Discovery, presented by PBS Books and the Association of University Presses. October 13, 2026.",
+    href: "https://www.pbsbooks.org/event/popular-science-from-cosmic-origins-to-everyday-discovery-uncovered/",
+    youtubeId: "VghD7dPKNao",
+  },
+  {
+    year: "2026",
+    title: "Waterloo LITE Seed Grant: Axiom learning pilot",
+    detail: "Niayesh Afshordi joins Waterloo's Faculty of Science Axiom learning-technology Seed Grant: a six-STEM-course pilot of pedagogically constrained GenAI learning agents, running from September 2026 to February 2028.",
+    href: "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/funded-lite-grant-projects/axiom-genai-agent-integration-platform-help-minimize",
+    image: "/images/news/axiom-learning-pilot.svg",
+  },
+  {
+    year: "2026",
+    title: "Three new preprints: cosmological gravity, primordial fluctuations, and the bounce",
+    detail: "New September preprints examine DESI and a cosmic glitch in gravity; current and future primordial-spectrum constraints; and a local cuscuton representation of the LQC bounce with Kristina Giesel. Open manuscripts and full collaborator credits are listed on Papers.",
+    href: "/publications/#paper-2609.40176",
+    image: "/images/writing/lqc-bounce-ellipse.svg",
+  },
   {
     year: "2026",
     title: "Remembering Rafael Sorkin at FQXi",

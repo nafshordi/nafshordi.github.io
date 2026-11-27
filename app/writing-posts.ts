@@ -1,4 +1,202 @@
-export const writingPosts = [
+import { isWritingVisible, removeUnreleasedLinks } from "./writing-release";
+
+export const allWritingPosts = [
+  {
+    title: "A Field That Never Waves, for a Universe That Bounces",
+    slug: "giving-the-big-bounce-a-local-description",
+    path: "/2026/10/12/giving-the-big-bounce-a-local-description/",
+    type: "post" as const,
+    date: "2026-10-12",
+    html: `<article class="writing-post">
+<p class="writing-dek">Loop quantum cosmology replaces the big bang with a bounce, but only inside a simplified model. Kristina Giesel and I asked whether that bounce can be written as a local, generally covariant theory without adding a new wave to the universe. It can, using a field whose only job is to enforce a rule.</p>
+<p>Run an ordinary expanding cosmological solution backward and the universe grows denser without limit, until the equations stop making sense. That breakdown, the big bang singularity, is less a description of the beginning than an admission that the theory has run out of road.</p>
+<p>Loop quantum cosmology, or LQC, offers one way past it. It applies quantum-gravity ideas to a deliberately simplified universe: perfectly smooth, the same in every direction, spatially flat. In that setting the familiar Friedmann equation, which ties the expansion rate <em>H</em> to the density <em>&rho;</em>, picks up a correction:</p>
+<p>
+<strong>
+<em>H</em>
+<sup>2</sup> = <em>&rho;</em>(1 &minus; <em>&rho;</em>/<em>&rho;</em>
+<sub>c</sub>)/(3<em>M</em>
+<sub>Pl</sub>
+<sup>2</sup>)</strong>
+</p>
+<p>At ordinary densities the correction is negligible. As <em>&rho;</em> approaches a finite critical density <em>&rho;</em>
+<sub>c</sub>, the right-hand side shrinks to zero, and so does <em>H</em>. Contraction halts, and expansion begins. There is a bounce instead of a singularity.</p>
+<h2>An equation is not yet a theory</h2>
+<p>This equation lives only in the simplified model. To ask how ripples, lumps or gravitational waves behave near the bounce, you want an <em>action</em>: a rule for spacetime that is local, can be written independently of a choice of coordinates (general covariance), and applies everywhere, not only to a perfectly smooth universe.</p>
+<p>That turns out to be hard. Lovelock's theorem leaves essentially Einstein gravity, with a possible cosmological constant, if we demand a local, metric-only theory with second-order equations in four dimensions. The usual way out is to add a new field. New fields, however, usually bring new waves and new particles. Earlier covariant reconstructions of the LQC bounce paid other prices. Some relied on functions obtained numerically or by fitting. Others removed the unwanted modes only perturbatively.</p>
+<h2>A field that only enforces</h2>
+<p>The tool we used is the cuscuton, a field that my colleagues and I proposed in 2006. Its kinetic term is a square root rather than the usual square. As a result, its equation of motion is not a wave equation at all. It is a <em>constraint</em>, a condition that the geometry of space must satisfy at each moment. Formally, its perturbations have an infinite speed of sound. That is a way of saying there is no wave to propagate. It does not mean signals can be sent instantaneously. In short, the cuscuton adds no extra locally propagating scalar.</p>
+<p>The key step was noticing that LQC already contains the right variable. In LQC, gravity enters through a compact angle, the polymerization angle <em>&theta;</em>. In terms of that angle, the density is <em>&rho;</em>
+<sub>c</sub>&thinsp;sin<sup>2</sup>(<em>&theta;</em>/2) and the expansion rate is proportional to sin&thinsp;<em>&theta;</em>. So we made <em>&theta;</em> the cuscuton field and gave its square-root term an angle-dependent tension.</p>
+<p>The pieces then fall into place. The cuscuton's constraint sets <em>H</em> proportional to sin&thinsp;<em>&theta;</em>. The field carries a <em>negative</em> energy density, which supplies exactly the &minus;<em>&rho;</em>
+<sup>2</sup>/<em>&rho;</em>
+<sub>c</sub> term. Einstein's equation then forces <em>&rho;</em> = <em>&rho;</em>
+<sub>c</sub>&thinsp;sin<sup>2</sup>(<em>&theta;</em>/2). Combined, these reproduce the LQC equation exactly, in closed form, with the bounce at <em>&theta;</em> = &pi;. No particular kind of matter has to be chosen. The result holds for any minimally coupled, conserved matter with <em>&rho;</em> + <em>p</em> &gt; 0 on the regular branch. Trajectories that violate the null energy condition fall outside it.</p>
+<figure class="writing-paper-figure">
+  <a href="/images/writing/lqc-bounce-ellipse.svg" target="_blank" rel="noreferrer"><picture><source media="(max-width: 640px)" srcset="/images/writing/lqc-bounce-ellipse-mobile.svg" /><img src="/images/writing/lqc-bounce-ellipse.svg" alt="Normalized LQC constraint: contraction approaches the critical-density bounce, then expansion returns toward lower density. The closed ellipse is not a prediction of repeated cycles." loading="lazy" decoding="async" /></picture></a>
+  <figcaption>Original diagram of the standard flat-FLRW LQC background constraint. Density is normalized to the critical density; the expansion rate is normalized to its maximum magnitude. Arrows assume minimally coupled conserved matter with density plus pressure positive, on the regular branch. A closed constraint locus does not by itself predict repeated cycles. This is not an observational measurement.</figcaption>
+</figure>
+<h2>Same bounce, different universes</h2>
+<p>We are not the only ones to reach this ellipse. Limiting-curvature mimetic gravity, which builds on a constrained clock field, reproduces the same flat-universe bounce. We found an exact bridge between the two approaches. A branchwise Legendre transformation maps the homogeneous mimetic system, with its clock fixed and its dust-like energy set to zero, onto our cuscuton. That bridge also explains where the cuscuton's odd-looking angular factors come from.</p>
+<p>The bridge ends at the smooth background. In a lumpy universe the two theories differ. Mimetic gravity carries an extra dust-like scalar, with zero sound speed in its minimal form and a negative squared sound speed in the version that reproduces LQC. The cuscuton carries no such mode. The lesson is that two theories can agree perfectly on how the whole universe expands and still disagree about the dynamics of the ripples on top of it.</p>
+<h2>What remains open</h2>
+<p>That lesson also limits our own result. Matching the background does not match perturbations, anisotropy or full loop quantum gravity. We have not yet computed perturbations for this particular action, and stability results for other cuscuton bounce models cannot stand in for that calculation. Anisotropic LQC generally modifies more than the mean curvature our construction tracks, so agreement there is not guaranteed. Our construction is an effective representation of the LQC holonomy correction. It is not derived from full quantum gravity, and it is not evidence that our universe actually bounced.</p>
+<p class="writing-closing">So why build it? Within effective LQC, several established methods of handling cosmic ripples share the same bounce but disagree about the ripples themselves. A specified covariant action removes that freedom at the classical level: expand it around a chosen bounce background, and its perturbation equations follow. Our angular cuscuton is now a definite candidate for that test. Agreement with a particular LQC perturbation prescription would extend the bridge beyond the smooth background. Disagreement would show where a field that never waves stops being enough. Either outcome is useful. The preprint, written with Kristina Giesel, is <a href="https://arxiv.org/abs/2609.35222">arXiv:2609.35222</a>. The original cuscuton paper is <a href="https://arxiv.org/abs/hep-th/0609150">arXiv:hep-th/0609150</a>.</p>
+</article>`,
+  },
+  {
+    title: "Sharper Eyes to see Universe's First Instant",
+    slug: "what-can-the-primordial-spectrum-tell-us",
+    path: "/2026/10/08/what-can-the-primordial-spectrum-tell-us/",
+    type: "post" as const,
+    date: "2026-10-08",
+    html: `<article class="writing-post">
+
+<p class="writing-dek">Whether popular stories of the Big Bang's first instant survive today's data depends on what else we let vary. The next generation of telescopes could remove that ambiguity.</p>
+
+<p>Ruling things out in cosmology has an uncomfortable feature: the verdict depends on what you assume you already know.</p>
+
+<p>Every structure in the universe, from galaxies and clusters to us, grew from tiny differences in density that existed at the very beginning. The cosmic microwave background, the oldest light we can see, preserves a record of them. Their statistical recipe is called the primordial power spectrum. It tells us how strong those early variations were at each physical scale. To a good approximation, it follows a simple power law with two key properties. The <em>tilt</em>, n<sub>s</sub>, sits just below 1, which means the fluctuations are slightly stronger on larger scales. The <em>running</em>, α<sub>s</sub>, asks whether that tilt itself drifts with scale.</p>
+
+<p>These two numbers matter because rival accounts of the first instant predict them. Starobinsky inflation, axion monodromy, holographic cosmologies, Quantum Quadratic Gravity and the Bi-thermal Big Bang each land somewhere between n<sub>s</sub> ≈ 0.96 and 0.983, with α<sub>s</sub> close to zero. Measuring the two numbers precisely is a way of cross-examining theories of the Big Bang itself.</p>
+
+<h2>A verdict that depends on the fine print</h2>
+
+<p>In <a href="https://arxiv.org/abs/2609.35964">a new preprint</a> with Zachary Cheslog, Emily Finson, Amanda MacInnis, Neelima Sehgal, Simran K. Nerval and Renée Hložek, we combined microwave-background data from <em>Planck</em>, ACT and SPT (together, CMB-PAS) with the latest galaxy-distance measurements from DESI DR2. In a more restrictive fit, where certain neutrino-sector quantities are held at their standard values, two models are disfavored at roughly 95% confidence. One is Starobinsky inflation. The other is the Bi-thermal Big Bang, which João Magueijo and I <a href="https://arxiv.org/abs/1603.03312">proposed</a>.</p>
+
+<p>That would make a tidy headline, but it would lean on the fine print. Neutrinos are already part of standard cosmology. The restrictive fit, however, fixes two quantities in the light-particle sector: the effective abundance of light relics, N<sub>eff</sub>, and the sum of the neutrino masses, Σm<sub>ν</sub>. Both leave imprints on the microwave sky that can partly mimic a change in tilt. There are good reasons to let them vary. Additional light relics contributing to the radiation density could shift N<sub>eff</sub> away from its standard value. The data's own upper limit on the mass sum, below 0.056 eV at 95% confidence, already sits in mild tension with neutrino-oscillation experiments.</p>
+
+<p>When we free both quantities, the extended nine-parameter fit gives n<sub>s</sub> = 0.9758 ± 0.0064 and α<sub>s</sub> = 0.0080 ± 0.0064. The running has a slightly positive central value but remains consistent with zero; there is no detection of nonzero running. Starobinsky inflation and the Bi-thermal model both fall back within the allowed region. This does not exonerate them, and it is not a preference for them. It means neither is excluded in this extended fit once those neutrino-sector quantities are left free.</p>
+
+<figure class="writing-paper-figure" id="spectrum-figure-2">
+  <a href="/images/writing/primordial-spectrum-figure-2.svg" target="_blank" rel="noreferrer"><picture><source media="(max-width: 640px)" srcset="/images/writing/primordial-spectrum-figure-2-mobile.svg" /><img src="/images/writing/primordial-spectrum-figure-2.svg" alt="Paper Figure 2: current gold constraints on primordial tilt and running, compared with smaller green SO-like and red CMB-HD-like conditional forecast contours. Seven original theory markers and ranges remain near zero running." loading="lazy" decoding="async" /></picture></a>
+  <figcaption>Adapted from <a href="https://arxiv.org/html/2609.35964v1#S6.F2.fig2" target="_blank" rel="noreferrer">Cheslog et al., Figure 2</a> (CC BY 4.0). The paper's actual contours and theory markers are preserved in a focused view with new labels. Gold: current Planck+ACT+SPT (CMB-PAS) and DESI DR2 constraints. Green and red: SO-like and CMB-HD-like forecasts with mock DESI data, centered on the current marginalized means. Inner and outer contours show 1σ and 2σ regions in the nine-parameter ΛCDM + α<sub>s</sub> + N<sub>eff</sub> + Σm<sub>ν</sub> analysis; n<sub>s</sub> is tilt and α<sub>s</sub> is running.</figcaption>
+</figure>
+
+<details><summary>Which theories do the markers represent?</summary><p>Light-blue star: Bi-thermal Big Bang. Blue pentagons: Starobinsky/Higgs inflation and exponential α-attractor. Pink circle: SUSY GUTS. Green upward triangles: axion monodromy/monomial inflation with power 2/5. Gray downward triangles: polynomial α-attractor with κ = 2. Gold squares: quantum quadratic gravity. Orange diamonds: renormalizable holographic cosmology. Inflationary ranges use N<sub>*</sub> = 47–57 e-folds where applicable, as in the paper.</p></details>
+
+<p>Quantum Quadratic Gravity is also in Figure 2, marked by squares. It connects directly to <a href="/2026/09/22/where-could-inflation-begin/">Where Could Inflation Begin?</a>, my recent essay on work with Ruolin Liu. There we asked how the quantum running of gravity could supply a starting point for inflation. Here, its predictions face the same tilt-and-running test as the other models.</p>
+
+<h2>What sharper eyes could do</h2>
+
+<p>The degeneracy need not remain this strong. We forecast what an SO-like and a CMB-HD-like survey, each combined with mock DESI distance data, could achieve. Both could substantially untangle N<sub>eff</sub> from the tilt. The forecasts are centered on today's marginalized mean values. <em>If</em> those central values persist, an SO-like survey could exclude the Bi-thermal and Starobinsky models at about 3σ. A CMB-HD-like survey could exclude every early-universe model we considered by at least 6σ, including the one I helped propose. That is the point of making a sharp prediction.</p>
+
+<p>The "if" carries real weight. Central values move as data improve. These forecasts measure how finely an instrument could resolve the question. They do not tell us which answer it will find.</p>
+
+<h2>Beyond two numbers</h2>
+
+<p>The tilt and running compress the spectrum into a couple of numbers. We can also ask about its full shape. For Figure 3, we drop the power-law assumption and fit the spectrum's amplitude in independent bins of wavenumber, together with four other standard cosmological parameters. This is a separate analysis from the nine-parameter fit above, and it is not model-free. Because the amplitude is entangled with the optical depth to reionization, τ, the quantity actually measured is e<sup>−2τ</sup>P(k).</p>
+
+<figure class="writing-paper-figure" id="spectrum-figure-3">
+  <a href="/images/writing/primordial-spectrum-figure-3.svg" target="_blank" rel="noreferrer"><picture><source media="(max-width: 640px)" srcset="/images/writing/primordial-spectrum-figure-3-mobile.svg" /><img src="/images/writing/primordial-spectrum-figure-3.svg" alt="Paper Figure 3 with both panels: weighted primordial power by scale, retaining current gray and gold bins, forecast orange and blue points and error bars, and two theory curves; below, the same results' fractional uncertainties on a logarithmic percent axis." loading="lazy" decoding="async" /></picture></a>
+  <figcaption>Adapted from <a href="https://arxiv.org/html/2609.35964v1#S6.F3" target="_blank" rel="noreferrer">Cheslog et al., Figure 3</a> (CC BY 4.0), preserving both original panels, plotted values and error bars. Upper panel: 10<sup>9</sup> e<sup>−2τ</sup>P(k), where τ is the optical depth to reionization, with 1σ errors. Lower panel: fractional uncertainty, relabeled as percentages on the original logarithmic scale. Gray is current Planck+ACT+DESI DR1 (P-ACT-LB); gold is current Planck+ACT+SPT (CMB-PAS). Orange and blue are SO-like and CMB-HD-like forecasts. The solid curve is the Planck 2018 best-fit power law; the dashed curve is an illustrative super-renormalizable holographic model. This reconstruction varies independent bin amplitudes and four ΛCDM parameters, rather than the nine-parameter fit in Figure 2. Its CMB-PAS result omits DESI DR2, whose effect here is small.</figcaption>
+</figure>
+
+<p>In the upper panel, the current bins sit comfortably on a simple power law. The dashed curve shows a non-power-law alternative, a super-renormalizable holographic spectrum that flattens on small scales. It is drawn to illustrate the kind of shape future data could test, not as something detected or favored. The lower panel shows the uncertainties, which are where the progress lies. Near k ≈ 0.2 Mpc<sup>−1</sup>, current CMB-PAS data pin the weighted spectrum to about 0.5% in our seven-bin scheme, and both forecast surveys reach about 0.1%. These numbers depend on the binning, and finer bins give larger errors per bin. Higher wavenumber means smaller physical scales. A CMB-HD-like survey would push to k ≈ 30 Mpc<sup>−1</sup>, about a hundred times smaller than current microwave-background experiments reach, though there it would constrain the spectrum only to within roughly a factor of ten.</p>
+
+<p class="writing-closing">The lesson I take from this paper is that the survival of Starobinsky inflation, and of my own model, is currently as much a statement about what we do not know about light relics and neutrino masses as it is about the first instant. That ignorance is measurable, and the next generation of surveys could turn today's conditional verdicts into much sharper ones. The question is also shifting. We used to ask what the tilt is. Increasingly, we can ask what the shape is, over a range of scales no experiment has yet probed. Whichever stories survive that test will have earned it.</p>
+
+<p>Read the preprint: <a href="https://arxiv.org/abs/2609.35964">arXiv:2609.35964</a> (v1). The collaboration released the binned-spectrum forecast code at <a href="https://github.com/CMB-HD/hdInitPk">hdInitPk</a>, which uses CAMB, and updated the public <a href="https://github.com/CMB-HD/hdlike">hdlike</a> likelihood and <a href="https://github.com/CMB-HD/hdfisher">hdfisher</a> Fisher codes so that parameter forecasts support CLASS as well as CAMB.</p>
+
+</article>`,
+  },
+  {
+    title: "Does the Universe Run on a Different G?",
+    slug: "dark-energy-or-a-glitch-in-gravity",
+    path: "/2026/10/05/dark-energy-or-a-glitch-in-gravity/",
+    type: "post" as const,
+    date: "2026-10-06",
+    html: `<article class="writing-post">
+<p class="writing-dek">DESI's map of cosmic distances is usually read as a hint that dark energy changes over time. In a new preprint, we test a leaner possibility: that the gravity steering cosmic expansion is slightly weaker than the gravity we measure up close.</p>
+<p>Physicists treat Newton's gravitational constant, <em>G</em>, as one of the fixed points of the world. We measure it in laboratory experiments and test its consequences with the motions of planets and pulsars. Then, almost without noticing, we carry that same number across an enormous leap in scale and put it into the equation that governs how the entire Universe expands.</p>
+<p>Laboratory measurements do not by themselves establish that step. It is an assumption, and a natural one. But it is still an assumption. In a new preprint with Robin Wen, Lukas Hergt and Douglas Scott, we ask whether the latest cosmological data are quietly telling us that it is slightly off.</p>
+<h2>An anomaly with a default story</h2>
+<p>The Dark Energy Spectroscopic Instrument (DESI) measures baryon acoustic oscillations (BAO). These are a ripple frozen into the distribution of galaxies, which serves as a cosmic ruler. Combined with the cosmic microwave background (CMB), the oldest light in the sky, DESI's data show a mild but persistent preference for departures from the standard cosmological model, ΛCDM.</p>
+<p>The usual reading is that dark energy evolves. The standard version adds two parameters, <em>w</em>
+<sub>0</sub> and <em>w</em>
+<sub>a</sub>, which describe how dark energy's behaviour changes over cosmic time. That is a useful description. It is not a theory, because it says nothing about what physical mechanism would set those two parameters.</p>
+<p>So we asked a simpler question. Are the data really asking for two new parameters, or for a single physical mismatch?</p>
+<h2>One parameter</h2>
+<p>The cosmic-glitch model allows two gravitational constants that are usually assumed equal to differ:</p>
+<ul>
+<li>
+<em>G</em>
+<sub>N</sub>, the Newtonian constant measured locally;</li>
+<li>
+<em>G</em>
+<sub>cosmo</sub>, the constant that sets how the homogeneous Universe expands.</li>
+</ul>
+<p>A single parameter captures the mismatch: Ω<sub>g</sub> = 1 − <em>G</em>
+<sub>N</sub>/<em>G</em>
+<sub>cosmo</sub>. When Ω<sub>g</sub> is zero, we recover standard cosmology. When it is negative, the Universe as a whole gravitates a little more weakly than a solar system does.</p>
+<p>This is not an arbitrary tweak. A mismatch of exactly this kind is a generic low-energy feature of gravity theories with a preferred slicing of time, including Hořava–Lifshitz gravity, Einstein-aether theory and the cuscuton. In the nearly incompressible Hořava/cuscuton limit discussed in the paper, a cosmic glitch remains a cosmological target even when local tests are satisfied.</p>
+<h2>A prediction held out of the fit</h2>
+<p>The most persuasive test is not a joint fit. A flexible model can fit a trend without tightly predicting it from an independent data set.</p>
+<p>Instead, we fit each model to the CMB alone, combining data from Planck, ACT and SPT, with no DESI data entering the fits. We then ask what each fitted model implies for DESI's distances. These distances are measured relative to the sound horizon, the size of the cosmic ruler.</p>
+<ul>
+<li>
+<strong>ΛCDM:</strong> fitted to the CMB, its predictions sit above DESI's angle-averaged and transverse points below a redshift of about one.</li>
+<li>
+<strong>The glitch:</strong> fitted to the same CMB data, it predicts a downward shift of 1–2% in exactly those distance ratios. Its band is about as narrow as the ΛCDM band and passes through the DESI points.</li>
+<li>
+<strong>Evolving dark energy:</strong> fitted to the CMB alone, its band spans several percent in either direction. The CMB by itself cannot pin down its two parameters.</li>
+</ul>
+<p>The broad band does not mean evolving dark energy fails once DESI is included; in a joint fit, it does well. It means the glitch makes the sharper commitment.</p>
+<p>This is a held-out comparison: DESI is kept out of the fit. It is not a forecast published before the data arrived.</p>
+<figure class="writing-paper-figure" id="glitch-figure-2">
+  <a href="/images/writing/cosmic-glitch-figure-2.svg" target="_blank" rel="noreferrer"><picture><source media="(max-width: 640px)" srcset="/images/writing/cosmic-glitch-figure-2-mobile.svg" /><img src="/images/writing/cosmic-glitch-figure-2.svg" alt="Paper Figure 2: CMB-only distance predictions for the standard model in gray, cosmic glitch in teal, and evolving dark energy in red, compared with black DESI DR2 measurements. All three distance panels are retained. Vertical axes show percent differences from the standard-model CMB best fit; horizontal axes show logarithmic redshift. Bands are plus or minus two sigma." loading="lazy" decoding="async" /></picture></a>
+  <figcaption><strong>Figure 2, adapted from the paper.</strong> Three ways to measure cosmic distances: angle-averaged, across the sky, and along the line of sight, each relative to the sound-horizon ruler r<sub>d</sub>. Zero means the ΛCDM CMB best fit. Dashed lines are each model's CMB-only best fit; bands are ±2σ posterior predictions; black points and error bars are DESI DR2 observations. The original plotted vectors are preserved, with clearer labels and ratio axes expressed as percent differences. <a href="https://arxiv.org/html/2609.40176v1#S0.F2" target="_blank" rel="noreferrer">Original Figure 2 and caption ↗</a></figcaption>
+</figure>
+<h2>The number</h2>
+<p>When the primary CMB data are combined with DESI's latest BAO release, we find</p>
+<p>
+<em>G</em>
+<sub>cosmo</sub>/<em>G</em>
+<sub>N</sub> = 0.9920 ± 0.0025.</p>
+<p>In other words, the gravity governing cosmic expansion comes out about 0.8% weaker than local gravity. That is a nominal 3.3σ preference within this model and this analysis.</p>
+<p>The CMB alone already leans in this direction, at about 2σ. DESI tightens the constraint without moving its centre. Adding CMB lensing and DES supernovae gives 0.9928 ± 0.0022, still at a nominal 3.3σ.</p>
+<figure class="writing-paper-figure" id="glitch-figure-1">
+  <a href="/images/writing/cosmic-glitch-figure-1.svg" target="_blank" rel="noreferrer"><picture><source media="(max-width: 640px)" srcset="/images/writing/cosmic-glitch-figure-1-mobile.svg" /><img src="/images/writing/cosmic-glitch-figure-1.svg" alt="Paper Figure 1: actual marginalized posterior curves for the glitch parameter, with CMB only in red, CMB plus DESI BAO in blue, and also lensing and supernovae in green. Adding DESI narrows the curve. All peak at negative values, corresponding to weaker cosmological gravity; the dashed zero line marks equal couplings. The axis expresses the glitch parameter as a percentage, not the exact percentage change in gravitational coupling." loading="lazy" decoding="async" /></picture></a>
+  <figcaption><strong>Figure 1, adapted from the paper.</strong> Adding DESI narrows the allowed mismatch without greatly moving its center. These are the original marginalized posterior curves, not Gaussian reconstructions. The horizontal axis shows 100 × Ω<sub>g</sub>, where Ω<sub>g</sub> = 1 − G<sub>N</sub>/G<sub>cosmo</sub>; negative values mean weaker cosmological gravity. The dashed zero line marks equal couplings. Posterior density is conditional on this model and analysis, not the probability that a gravity theory is true. <a href="https://arxiv.org/html/2609.40176v1#S0.F1" target="_blank" rel="noreferrer">Original Figure 1 and caption ↗</a></figcaption>
+</figure>
+<h2>What this does not settle</h2>
+<p>A 3.3σ preference within one model is not a probability that the model is true, and it is not a discovery.</p>
+<p>Comparing the competing explanations requires a different calculation: Bayesian evidence. For computational reasons, we computed it with the foreground-marginalized SPA lite CMB likelihood, rather than the Hillik likelihood used for the main fit. Relative to ΛCDM, the differences in log-evidence under our adopted priors are:</p>
+<ul>
+<li>
+<strong>CMB plus DESI:</strong> both the glitch and evolving dark energy score about +3.2. That is a tie, so the second parameter buys nothing extra.</li>
+<li>
+<strong>Adding lensing and supernovae:</strong> the glitch drops to +1.1 and evolving dark energy to +2.2. That mildly favours evolving dark energy, whose extra freedom can accommodate the higher matter density that supernovae prefer.</li>
+</ul>
+<p>Neither result is a decisive verdict, and both depend on the choice of priors.</p>
+<p>The theory also has an open seam. We model how fluctuations evolve with an effective prescription. When we vary the assumed sound speed of those fluctuations, the preference for weaker cosmological gravity survives, staying at or above 2.8σ. Its numerical value shifts, however: in the high-sound-speed regime the physical theories point to, Ω<sub>g</sub> is closer to −0.006.</p>
+<p>A first-principles treatment of finite-speed perturbations, derived from an underlying gravitational theory, is still to be done. This result is not a detection of Hořava gravity as a complete theory, and it is not evidence that every modified-gravity idea is favoured.</p>
+<h2>How it could fail</h2>
+<p>The glitch is testable precisely because its two constants play different roles. Expansion follows <em>G</em>
+<sub>cosmo</sub>, while the pull of matter on matter still follows <em>G</em>
+<sub>N</sub>. As a result, cosmic structure grows slightly faster than in ΛCDM. The model predicts that:</p>
+<ul>
+<li>the late-time clustering amplitude should exceed the ΛCDM extrapolation from the CMB by a few percent;</li>
+<li>the clustering combination fσ<sub>8</sub>, measured through redshift-space distortions, should show a nearly constant offset of about 3% between redshifts 0.3 and 1.5;</li>
+<li>gravitational lensing and galaxy motions should respond in lockstep;</li>
+<li>slowly evolving gravitational potentials should leave a mark in correlations between the CMB and galaxies.</li>
+</ul>
+<p>These checks have to be carried out within the glitch model itself, rather than by borrowing parameters inferred under ΛCDM. DESI, Euclid, Rubin, ACT, SPT and the Simons Observatory can all sharpen the test.</p>
+<p class="writing-closing">What makes this result interesting to me is not the significance alone, but the economy. One number, calibrated on the oldest light in the Universe, lands where DESI's galaxies sit. That agreement may still dissolve under better data or a fuller theory. Even so, the DESI-era anomaly need not be read first as evidence of evolving dark energy. A single, physically motivated glitch in gravity deserves to be tested alongside evolving dark energy, not after it, and structure-growth measurements are where it will stand or fall.</p>
+<h2>Resources</h2>
+<ul>
+<li>
+<a href="https://arxiv.org/abs/2609.40176">Wen, Hergt, Afshordi &amp; Scott, “Is DESI Seeing Dynamical Dark Energy, or a Cosmic Glitch in Gravity?” (arXiv:2609.40176, preprint)</a>
+</li>
+<li>
+<a href="https://arxiv.org/abs/2311.03028">Earlier cosmic-glitch paper (arXiv:2311.03028)</a>
+</li>
+<li>
+<a href="https://github.com/lukashergt/CAMB/tree/CGG">Modified CAMB code for the cosmic-glitch model</a>
+</li>
+</ul>
+</article>`,
+  },
   {
     title: "Where Could Inflation Begin?",
     slug: "where-could-inflation-begin",
@@ -520,3 +718,7 @@ export const writingPosts = [
 </article>`,
   },
 ];
+
+export const writingPosts = allWritingPosts
+  .filter(post => isWritingVisible(post.path))
+  .map(post => ({ ...post, html: removeUnreleasedLinks(post.html) }));

@@ -45,3 +45,8 @@ __pycache__/
 /cv/*.log
 /cv/*.out
 /cv/*.pdf
+/cv/*.fls
+/cv/*.fdb_latexmk
+*.tsbuildinfo
+# Private review package, including audit logs and draft-only static exports.
+/drafts/2026-10-three-paper-release/
