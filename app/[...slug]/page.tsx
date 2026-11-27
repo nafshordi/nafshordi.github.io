@@ -185,7 +185,6 @@ function ResearchPage() {
         <span className="dashboard-thumb" aria-hidden="true"><span className="dashboard-thumb-title">BIG MYSTERIES</span><span className="dashboard-thumb-chart dashboard-thumb-chart-one"><i /><i /><i /><i /></span><span className="dashboard-thumb-chart dashboard-thumb-chart-two"><i /><i /><i /></span><span className="dashboard-thumb-axis" /></span>
         <span className="dashboard-card-copy"><strong>Explore the Big Mysteries dashboard</strong><span>Interactive survey explorer ↗</span></span>
       </a>
-      <p className="notice">Updated in October 2026 from current research profiles and the recent publication record. The figures are selected illustrations from the preserved research archive.</p>
       <h2>Research directions</h2>
       <p>I work on astrophysics, cosmology, and the physics of gravity, with a particular interest in observational hints that can address fundamental questions.</p>
       <div className="research-feature-grid">
@@ -225,7 +224,6 @@ function PeoplePage() {
     <div className="content-page">
       <h2>Current members</h2>
       <div className="people-grid">{currentPeople.map((person) => <PersonCard key={person.name} person={person} />)}</div>
-      <p className="notice">Personnel updates added in October 2026. Some external profiles do not expose stable portrait files; those entries use initials until a preferred portrait is supplied. New members, departures, projects, and destinations will be reconfirmed in the monthly group update.</p>
       <h2>Former group members</h2>
       <div className="people-grid">{alumniPeople.map((person) => <PersonCard key={person.name} person={person} />)}</div>
       <p className="notice">These cards combine the original historical roster with completed and withdrawn student/postdoctoral records from the long CV. Current and in-progress people remain in the current-members section. Please send corrections or updated photographs; uncertain details are labelled rather than guessed.</p>
@@ -271,7 +269,6 @@ function TalksPage() {
       <p className="notice">Recent entries link to the relevant event page or presentation deck.</p>
       <ul className="talk-archive-list talk-recent-list">{recentTalks.map((talk) => <li className="talk-archive-entry" key={talk.href}><time>{talk.date}</time><div><a href={talk.href} target="_blank" rel="noreferrer" aria-label={`Open ${talk.linkLabel?.toLowerCase() ?? "PDF deck"} for ${talk.title}`}>{talk.title} ↗</a><p>{talk.venue}</p><span className="talk-file-type">{talk.linkLabel ?? "PDF deck"}</span></div></li>)}</ul>
       <h2 id="historical-talks">Historical talks & recordings</h2>
-      <p>The historical archive uses the same record style and retains direct links to slides, recordings, and event pages. YouTube recordings are shown with thumbnails when the original archive supplied them.</p>
     </div>
     {legacy ? <div className="talks-legacy"><Content html={prepareTalkArchive(legacy.html)} /></div> : null}
   </>;
@@ -333,7 +330,6 @@ function NewsPage() {
   return <>
     <PageHero title="News & media"><p>Public talks, interviews, articles, reviews, and media coverage in English and Persian.</p></PageHero>
     <div className="content-page news-intro">
-      <p className="notice">Recent coverage and the historical collection use one consistent card style. Article images and YouTube thumbnails open the original source.</p>
       <section className="news-additions" aria-label="Recent news and media coverage">
         <h2>Recent additions</h2>
         {Object.entries(coverageByYear).sort(([a], [b]) => Number(b) - Number(a)).map(([year, items]) => <div key={year}>
@@ -355,7 +351,6 @@ function ArchivePage() {
   return <>
     <PageHero title="Complete archive"><p>Every page and post imported from the original WordPress website, including research, courses, outreach, COVID material, and group history.</p></PageHero>
     <div className="content-page">
-      <p className="notice">Nothing in this index sends you back to WordPress: each item is a local page in the GitHub site. Historical external references are retained on their original pages when the destination is still available.</p>
       <div className="archive-collections">
         <Link href="/welcome/original-home/"><strong>Original homepage</strong><span>Biographical notes and links preserved beneath the new design</span></Link>
         <Link href="/welcome/my-courses/"><strong>Courses</strong><span>Teaching material from the original site</span></Link>
@@ -377,7 +372,7 @@ function CvPage() {
   return <>
     <PageHero title="Curriculum vitae"><p>A public, regularly reviewed account of research, appointments, teaching, talks, and service.</p></PageHero>
     <div className="content-page">
-      <p className="notice">Updated 30 October 2026. The short CV is a one-page overview; the full academic CV includes the current group, complete scholarly record, supervision history, and presentations. These public PDFs omit private information.</p>
+      <p className="notice">Updated 27 November 2026. The short CV is a one-page overview; the full academic CV includes the current group, complete scholarly record, supervision history, and presentations. These public PDFs omit private information.</p>
       <div className="cv-downloads">
         <a className="button" href="/downloads/niayesh-afshordi-cv.pdf" target="_blank" rel="noreferrer">Open CV <span>Short public CV · PDF</span></a>
         <a className="button button-outline" href="/downloads/niayesh-afshordi-academic-cv.pdf" target="_blank" rel="noreferrer">Open full CV <span>Long academic CV · PDF</span></a>

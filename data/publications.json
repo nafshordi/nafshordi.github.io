@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-10",
-  "total_count": 163,
+  "generated_at": "2026-11-27",
+  "total_count": 167,
   "arxiv_author_result_count": 156,
   "arxiv_author_result_count_checked_at": "2026-10-30",
   "source_provenance": {
@@ -28,7 +28,12 @@
     "targeted_additions": {
       "checked_at": "2026-10-09",
       "method": "Four preprints verified directly against current arXiv API, abstract, and HTML records; existing records retained.",
-      "urls": ["https://arxiv.org/abs/2610.07422", "https://arxiv.org/abs/2609.40176", "https://arxiv.org/abs/2609.35964", "https://arxiv.org/abs/2609.35222"]
+      "urls": [
+        "https://arxiv.org/abs/2610.07422",
+        "https://arxiv.org/abs/2609.40176",
+        "https://arxiv.org/abs/2609.35964",
+        "https://arxiv.org/abs/2609.35222"
+      ]
     },
     "completeness_audit": {
       "checked_at": "2026-10-30",
@@ -36,9 +41,136 @@
       "arxiv_total": 156,
       "missing_arxiv_ids": []
     },
+    "targeted_additions_2026_11": {
+      "checked_at": "2026-11-27",
+      "method": "Four preprints verified against their arXiv abstract pages, the arXiv author API and INSPIRE author 1023532 (2611.24803, astro-ph.GA only, is not yet on INSPIRE); existing records retained.",
+      "urls": [
+        "https://arxiv.org/abs/2611.26591",
+        "https://arxiv.org/abs/2611.24803",
+        "https://arxiv.org/abs/2611.13829",
+        "https://arxiv.org/abs/2611.13100"
+      ]
+    },
     "note": "The 2026-09-22 baseline was supplemented by four directly verified arXiv preprints through 2026-10-09. All 156 arXiv author-record identifiers were cross-checked on 2026-10-30 without reimporting older metadata. Google Scholar is linked for discovery and citation counts and was manually cross-checked on the date above, but is not imported automatically because it has no supported public API and its result rows are not a deduplicated publication record."
   },
   "publications": [
+    {
+      "title": "Which black hole modes ring freely? Horizon regularity, the forced ringdown transient, and GW250114",
+      "authors": [
+        "Jahed Abedi",
+        "Niayesh Afshordi"
+      ],
+      "publication_date": null,
+      "arxiv_submitted_date": "2026-11-19",
+      "updated_date": "2026-11-19",
+      "year": 2026,
+      "publication_type": "preprint",
+      "journal": null,
+      "arxiv_id": "2611.26591",
+      "arxiv_url": "https://arxiv.org/abs/2611.26591",
+      "doi": null,
+      "doi_url": null,
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE",
+        "hep-th"
+      ],
+      "sources": [
+        "INSPIRE",
+        "arXiv"
+      ],
+      "date": "2026-11-19",
+      "status": "preprint",
+      "url": "https://arxiv.org/abs/2611.26591"
+    },
+    {
+      "title": "Cross-Dataset Inference of Central-Satellite Classification and Host Halo Masses from Galaxy neighbours with Machine Learning",
+      "authors": [
+        "Alice Chen",
+        "Camille Avestruz",
+        "Niayesh Afshordi",
+        "Yen-Ting Lin"
+      ],
+      "publication_date": null,
+      "arxiv_submitted_date": "2026-11-18",
+      "updated_date": "2026-11-18",
+      "year": 2026,
+      "publication_type": "preprint",
+      "journal": null,
+      "arxiv_id": "2611.24803",
+      "arxiv_url": "https://arxiv.org/abs/2611.24803",
+      "doi": null,
+      "doi_url": null,
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "sources": [
+        "arXiv"
+      ],
+      "date": "2026-11-18",
+      "status": "preprint",
+      "url": "https://arxiv.org/abs/2611.24803"
+    },
+    {
+      "title": "Stable cosmology under flexible covariances: Rescaling and cross-survey correlations in DESI BAO and supernova data",
+      "authors": [
+        "Eleni-Anna Kolonia",
+        "Haoye Li",
+        "Hanyu Zhang",
+        "Niayesh Afshordi"
+      ],
+      "publication_date": null,
+      "arxiv_submitted_date": "2026-11-10",
+      "updated_date": "2026-11-10",
+      "year": 2026,
+      "publication_type": "preprint",
+      "journal": null,
+      "arxiv_id": "2611.13829",
+      "arxiv_url": "https://arxiv.org/abs/2611.13829",
+      "doi": null,
+      "doi_url": null,
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "sources": [
+        "INSPIRE",
+        "arXiv"
+      ],
+      "date": "2026-11-10",
+      "status": "preprint",
+      "url": "https://arxiv.org/abs/2611.13829"
+    },
+    {
+      "title": "Fast Scrambling Cosmology",
+      "authors": [
+        "Aliv Sahoo",
+        "Fatima Abbasi",
+        "Jake McNaughton",
+        "Niayesh Afshordi"
+      ],
+      "publication_date": null,
+      "arxiv_submitted_date": "2026-11-09",
+      "updated_date": "2026-11-09",
+      "year": 2026,
+      "publication_type": "preprint",
+      "journal": null,
+      "arxiv_id": "2611.13100",
+      "arxiv_url": "https://arxiv.org/abs/2611.13100",
+      "doi": null,
+      "doi_url": null,
+      "categories": [
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-th"
+      ],
+      "sources": [
+        "INSPIRE",
+        "arXiv"
+      ],
+      "date": "2026-11-09",
+      "status": "preprint",
+      "url": "https://arxiv.org/abs/2611.13100"
+    },
     {
       "title": "Cuscuton Fifth Force: Implications of Non-Dynamical Scalars for Structure Growth",
       "authors": [
@@ -205,15 +337,25 @@
       "arxiv_url": "https://arxiv.org/abs/2610.07422",
       "doi": null,
       "doi_url": null,
-      "categories": ["quant-ph", "gr-qc"],
-      "sources": ["arXiv"],
+      "categories": [
+        "quant-ph",
+        "gr-qc"
+      ],
+      "sources": [
+        "arXiv"
+      ],
       "date": "2026-10-05",
       "status": "preprint",
       "url": "https://arxiv.org/abs/2610.07422"
     },
     {
       "title": "Is DESI Seeing Dynamical Dark Energy, or a Cosmic Glitch in Gravity?",
-      "authors": ["Robin Y. Wen", "Lukas Tobias Hergt", "Niayesh Afshordi", "Douglas Scott"],
+      "authors": [
+        "Robin Y. Wen",
+        "Lukas Tobias Hergt",
+        "Niayesh Afshordi",
+        "Douglas Scott"
+      ],
       "publication_date": null,
       "arxiv_submitted_date": "2026-09-30",
       "updated_date": "2026-09-30",
@@ -224,15 +366,27 @@
       "arxiv_url": "https://arxiv.org/abs/2609.40176",
       "doi": null,
       "doi_url": null,
-      "categories": ["astro-ph.CO"],
-      "sources": ["arXiv"],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "sources": [
+        "arXiv"
+      ],
       "date": "2026-09-30",
       "status": "preprint",
       "url": "https://arxiv.org/abs/2609.40176"
     },
     {
       "title": "Current and Future Constraints on the Primordial Power Spectrum",
-      "authors": ["Zachary Cheslog", "Emily Finson", "Amanda MacInnis", "Neelima Sehgal", "Niayesh Afshordi", "Simran K. Nerval", "Renée Hložek"],
+      "authors": [
+        "Zachary Cheslog",
+        "Emily Finson",
+        "Amanda MacInnis",
+        "Neelima Sehgal",
+        "Niayesh Afshordi",
+        "Simran K. Nerval",
+        "Renée Hložek"
+      ],
       "publication_date": null,
       "arxiv_submitted_date": "2026-09-28",
       "updated_date": "2026-09-28",
@@ -243,15 +397,24 @@
       "arxiv_url": "https://arxiv.org/abs/2609.35964",
       "doi": null,
       "doi_url": null,
-      "categories": ["astro-ph.CO", "hep-ph", "hep-th"],
-      "sources": ["arXiv"],
+      "categories": [
+        "astro-ph.CO",
+        "hep-ph",
+        "hep-th"
+      ],
+      "sources": [
+        "arXiv"
+      ],
       "date": "2026-09-28",
       "status": "preprint",
       "url": "https://arxiv.org/abs/2609.35964"
     },
     {
       "title": "A Cuscuton Representation of the Loop Quantum Cosmology Bounce",
-      "authors": ["Niayesh Afshordi", "Kristina Giesel"],
+      "authors": [
+        "Niayesh Afshordi",
+        "Kristina Giesel"
+      ],
       "publication_date": null,
       "arxiv_submitted_date": "2026-09-28",
       "updated_date": "2026-09-28",
@@ -262,8 +425,14 @@
       "arxiv_url": "https://arxiv.org/abs/2609.35222",
       "doi": null,
       "doi_url": null,
-      "categories": ["gr-qc", "astro-ph.CO", "hep-th"],
-      "sources": ["arXiv"],
+      "categories": [
+        "gr-qc",
+        "astro-ph.CO",
+        "hep-th"
+      ],
+      "sources": [
+        "arXiv"
+      ],
       "date": "2026-09-28",
       "status": "preprint",
       "url": "https://arxiv.org/abs/2609.35222"

@@ -16,6 +16,9 @@ const intentionallyReplacedLegacyUrls = new Set([
   "https://www.dropbox.com/sh/8wdfwq2w71m2n11/AADyCug38aZFBSAq9qcOU_TEa?dl=0",
   "https://www.dropbox.com/sh/kz43x6iievxe85f/AACLsVv6dpp2eqTuaBSzLYega?dl=0",
   "https://www.dropbox.com/sh/xy1tbqfxqdnilkm/AAC7R7_jDfg4gMzZDmE0cuqsa?dl=0",
+  // Retired search links replaced on 27 November 2026 with current author pages.
+  "http://arxiv.org:443/find/grp_q-bio,grp_stat,grp_cs,grp_q-fin,grp_math,grp_physics/1/au:+yazdi_y/0/1/0/all/0/1",
+  "http://inspirebeta.net/search?ln=en&p=find+a+n+afshordi&action_search=Search",
 ]);
 
 function decodeEntities(value) {

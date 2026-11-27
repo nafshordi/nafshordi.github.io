@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-09-08T11:05:42+00:00",
+  "generated_at": "2026-11-27T16:24:51+00:00",
   "source_description": "Local My Talks archive (files remain in the source archive).",
-  "count": 572,
+  "count": 577,
   "by_format": {
-    "Keynote": 212,
-    "PDF": 217,
-    "PowerPoint": 137,
+    "Keynote": 214,
+    "PDF": 218,
+    "PowerPoint": 139,
     "Web slides": 6
   },
   "talks": [
@@ -2854,6 +2854,15 @@
       "bytes": 5136340
     },
     {
+      "title": "Everpresent Lambda Sorkin Remembrance 2026",
+      "category": "General archive",
+      "year": "2026",
+      "format": "PowerPoint",
+      "path": "Everpresent_Lambda_Sorkin_Remembrance_2026.pptx",
+      "modified": "2026-10-12",
+      "bytes": 1212659
+    },
+    {
       "title": "gravity",
       "category": "Gravity, the ultimate cosmological frontier",
       "year": null,
@@ -4465,6 +4474,15 @@
       "bytes": 3111936
     },
     {
+      "title": "Scrambled Spacetime Qiskit Fall Fest 2026",
+      "category": "Qiskit Fall Fest 2026",
+      "year": "2026",
+      "format": "PowerPoint",
+      "path": "Qiskit Fall Fest 2026/Scrambled_Spacetime_Qiskit_Fall_Fest_2026.pptx",
+      "modified": "2026-11-05",
+      "bytes": 3739124
+    },
+    {
       "title": "QPOs",
       "category": "QPOs",
       "year": null,
@@ -4573,6 +4591,15 @@
       "bytes": 86236485
     },
     {
+      "title": "Making Quantum Gravity Observable - IPMU 2026 - edited",
+      "category": "Quadratic Gravity",
+      "year": "2026",
+      "format": "Keynote",
+      "path": "Quadratic Gravity/Making Quantum Gravity  Observable - IPMU 2026 - edited.key",
+      "modified": "2026-10-01",
+      "bytes": 110964691
+    },
+    {
       "title": "QG Wild Hangzhou 2026",
       "category": "Quadratic Gravity",
       "year": "2026",
@@ -4634,6 +4661,24 @@
       "path": "Quadratic Gravity/Quantum Gravity in the Wild - CEICO Colloquium 2026 - Reviewed.pptx",
       "modified": "2026-08-20",
       "bytes": 8122431
+    },
+    {
+      "title": "Quantum Gravity in the Wild- UNM-2026",
+      "category": "Quadratic Gravity",
+      "year": "2026",
+      "format": "Keynote",
+      "path": "Quadratic Gravity/Quantum Gravity in the Wild- UNM-2026.key",
+      "modified": "2026-10-22",
+      "bytes": 137897324
+    },
+    {
+      "title": "Quantum Gravity in the Wild- UNM-2026",
+      "category": "Quadratic Gravity",
+      "year": "2026",
+      "format": "PDF",
+      "path": "Quadratic Gravity/Quantum Gravity in the Wild- UNM-2026.pdf",
+      "modified": "2026-10-19",
+      "bytes": 102077620
     },
     {
       "title": "QBH IHEP Beijing 2024",
