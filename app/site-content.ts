@@ -280,6 +280,13 @@ export const currentPeople: GroupMember[] = [
     profileHref: "https://www.linkedin.com/in/owen-roth-777400271/",
   },
   {
+    name: "Danial Ghamari",
+    role: "Undergraduate researcher (co-supervised)",
+    years: "Fall 2026",
+    research: "G2 instantons; PHYS 437 project co-supervised with Spiro Karigiannis.",
+    destination: "University of Waterloo.",
+  },
+  {
     name: "Xavier Burgess",
     role: "Undergraduate researcher",
     years: "Winter 2027",
