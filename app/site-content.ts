@@ -222,7 +222,7 @@ export const currentPeople: GroupMember[] = [
     name: "Shoshauna Gauvin",
     role: "PhD student",
     years: "From January 2027",
-    research: "PhD studies in the group begin in January 2027.",
+    research: "Relativistic quantum information.",
     destination: "University of Waterloo.",
   },
   {
@@ -280,13 +280,6 @@ export const currentPeople: GroupMember[] = [
     profileHref: "https://www.linkedin.com/in/owen-roth-777400271/",
   },
   {
-    name: "Danial Ghamari",
-    role: "Undergraduate researcher (co-supervised)",
-    years: "Fall 2026",
-    research: "G2 instantons; PHYS 437 project co-supervised with Spiro Karigiannis.",
-    destination: "University of Waterloo.",
-  },
-  {
     name: "Xavier Burgess",
     role: "Undergraduate researcher",
     years: "Winter 2027",
@@ -331,12 +324,12 @@ const cvAlumniAdditions: GroupMember[] = [
   { name: "Oleksandra Hrytseniak", role: "Master’s researcher", years: "2022–2023", research: "Search for flattened non-Gaussianity.", destination: "Resident PhD student, Perimeter Institute and University of Waterloo.", image: "/images/online/oleksandra-hrytseniak.jpg", profileHref: "https://perimeterinstitute.ca/people/oleksandra-hrytseniak" },
   { name: "Wan Zen Chua", role: "Master’s researcher", years: "2019–2020", research: "Electromagnetic albedo of fuzzballs.", destination: "PhD student, Cornell University.", image: "/images/online/wan-zhen-chua.jpg", profileHref: "https://physics.cornell.edu/wan-zhen-chua" },
   { name: "Qingwen Wang", role: "Master’s and PhD researcher", years: "2015–2020", research: "Fuzzball approach to black holes and black-hole echology.", destination: "XVA Quant, Scotiabank.", image: "/images/online/qingwen-wang.jpg", profileHref: "https://ca.linkedin.com/in/qingwenwang" },
-  { name: "Abhineet Agarwal", role: "Master’s researcher", years: "2010–2012", research: "Thermal tachyacoustic cosmology.", destination: "PhD completed at Jamia Millia Islamia in 2020; current appointment to be confirmed.", image: "/images/online/abhineet-agarwal.jpg", profileHref: "https://www.ctp-jamia.res.in/people/abhineet.html", verification: "Please confirm Abhineet’s current appointment." },
+  { name: "Abhineet Agarwal", role: "Master’s researcher", years: "2010–2012", research: "Thermal tachyacoustic cosmology.", destination: "PhD completed at Jamia Millia Islamia in 2020.", image: "/images/online/abhineet-agarwal.jpg", profileHref: "https://www.ctp-jamia.res.in/people/abhineet.html", verification: "Please confirm Abhineet’s current appointment." },
   { name: "Jiayue Yang", role: "Master’s researcher", years: "2022–2024", research: "Entropy of analogue black holes in tilted Dirac-cone materials.", destination: "PhD student, University of Waterloo.", image: "/images/online/jiayue-yang.jpg", profileHref: "https://uwaterloo.ca/institute-for-quantum-computing/contacts/jiayue-yang" },
   { name: "Supranta Boruah", role: "Master’s researcher", years: "2017–2018", research: "Milky Way mass and clustering in Gaia action space.", destination: "Center for Particle Cosmology Fellow, University of Pennsylvania.", image: "/images/online/supranta-boruah.jpg", profileHref: "https://supranta.github.io/" },
   { name: "Hyungjin (Tony) Kim", role: "Master’s researcher", years: "2016–2017", research: "Cuscuton theory, modified dispersion relations, and pulsar constraints on vacuum noise.", destination: "Software Engineer, Validus Risk Management.", image: "/images/online/hyungjin-kim.png", profileHref: "https://inspirehep.net/search?p=exactauthor%3AHyungjin.Kim.2&sf=earliestdate" },
-  { name: "Yosdanis Vázquez Ponce", role: "Master’s researcher", years: "2009–2012", research: "Black-hole halo model and holographic cosmology.", destination: "Current role to be confirmed.", image: "/images/online/yosdanis-ponce.jpg", profileHref: "https://www.linkedin.com/in/yvponce", verification: "Please confirm Yosdanis’s current role; public profiles conflict between Alex’s Transport Group and the previous Miami Dade listing." },
-  { name: "Valentin Boyanov Savov", role: "Visiting PhD researcher", years: "2022", research: "Aspects of quantum black holes in semiclassical gravity.", destination: "Postdoctoral researcher, CENTRA and Instituto Superior Técnico, Lisbon, through April 2026; current appointment to be confirmed.", image: "/images/online/valentin-savov.png", profileHref: "https://www.cienciavitae.pt/portal/en/CD11-D1DE-251F", verification: "Please confirm whether Valentin’s appointment was renewed after April 2026." },
+  { name: "Yosdanis Vázquez Ponce", role: "Master’s researcher", years: "2009–2012", research: "Black-hole halo model and holographic cosmology.", destination: "Former group member.", image: "/images/online/yosdanis-ponce.jpg", profileHref: "https://www.linkedin.com/in/yvponce", verification: "Please confirm Yosdanis’s current role; public profiles conflict between Alex’s Transport Group and the previous Miami Dade listing." },
+  { name: "Valentin Boyanov Savov", role: "Visiting PhD researcher", years: "2022", research: "Aspects of quantum black holes in semiclassical gravity.", destination: "Postdoctoral researcher, CENTRA and Instituto Superior Técnico, Lisbon, through April 2026.", image: "/images/online/valentin-savov.png", profileHref: "https://www.cienciavitae.pt/portal/en/CD11-D1DE-251F", verification: "Please confirm whether Valentin’s appointment was renewed after April 2026." },
   { name: "Luís Felipe Longo Micchi", role: "Visiting PhD researcher", years: "2019–2024", research: "Echo diversity in binary-black-hole mergers and spectrogram correlated stacking.", destination: "Postdoctoral researcher, Friedrich Schiller University Jena.", image: "/images/online/luis-longo-micchi.jpg", profileHref: "https://igc.psu.edu/people/bio/lfl5384/" },
   { name: "Daichi Tsuna", role: "Visiting PhD researcher", years: "2019–2020", research: "Quantum black-hole seismology.", destination: "ITC Fellow, Center for Astrophysics | Harvard & Smithsonian.", image: "/images/online/daichi-tsuna.jpg", profileHref: "https://www.cfa.harvard.edu/people/daichi-tsuna" },
   { name: "Aaron Held", role: "Visiting PhD researcher", years: "2018–2019", research: "Quantum black holes in asymptotic safety.", destination: "Philippe Meyer Junior Research Chair, École Normale Supérieure, Paris.", image: "/images/online/aaron-held.jpg", profileHref: "https://www.lpens.ens.psl.eu/institut-philippe-meyer/junior-research-chair/aaron-held/?lang=en" },
@@ -804,6 +797,7 @@ export const battleOfBigBang = {
     { label: "Popular Science Books", href: "https://popsciencebooks.blogspot.com/2025/06/battle-of-big-bang-niayesh-afshordi-and.html" },
   ],
   interviews: [
+    { date: "November 20, 2026", title: "Was the speed of light different during the Big Bang? — The Mansions of Science", href: "https://www.youtube.com/watch?v=BPHuvzenSuE" },
     { date: "October 13, 2026", title: "PBS Books Uncovered — Popular Science: From Cosmic Origins to Everyday Discovery", href: "https://www.youtube.com/watch?v=VghD7dPKNao" },
     { date: "June 2026", title: "Audiobook Preview — Google Play Books", href: "https://www.youtube.com/watch?v=ybBwC_Nd1rc&t=2113s" },
     { date: "May 2026", title: "What Came Before The Big Bang?", href: "https://youtu.be/lFVqEZ1qF_g" },
@@ -833,6 +827,13 @@ export const externalProfiles = [
 export const recentMediaCoverage: ReadonlyArray<{
   year: string; title: string; detail: string; href: string; image?: string; youtubeId?: string;
 }> = [
+  {
+    year: "2026",
+    title: "Was the speed of light different during the Big Bang?",
+    detail: "The Mansions of Science interview on Battle of the Big Bang, varying-speed-of-light cosmology, dark energy and other ideas in fundamental physics, November 2026",
+    href: "https://www.youtube.com/watch?v=BPHuvzenSuE",
+    youtubeId: "BPHuvzenSuE",
+  },
   {
     year: "2026",
     title: "PBS Books: Battle of the Big Bang on Uncovered",
@@ -937,6 +938,30 @@ export const recentMediaCoverage: ReadonlyArray<{
     detail: "Perimeter Institute and University of Waterloo news, March 2026",
     href: "https://perimeterinstitute.ca/news/new-theory-reshapes-quantum-view-big-bang",
     image: "/media/2026/02/image.png",
+  },
+  {
+    year: "2026",
+    title: "New tweak to Einstein's relativity could transform our understanding of the Big Bang",
+    detail: "Live Science coverage of the quadratic-gravity Big Bang paper (Phys. Rev. Lett., 2026), with comments by email, April 2026",
+    href: "https://www.livescience.com/physics-mathematics/a-new-tweak-to-einsteins-relativity-could-transform-our-understanding-of-the-big-bang",
+  },
+  {
+    year: "2026",
+    title: "What is quantum gravity? Scientists think it could explain the beginning of our universe",
+    detail: "Space.com on the quadratic-gravity Big Bang paper, April 2026",
+    href: "https://www.space.com/astronomy/what-is-quantum-gravity-scientists-think-it-could-explain-the-beginning-of-our-universe",
+  },
+  {
+    year: "2026",
+    title: "New research says the Big Bang may be linked to a deeper theory of gravity",
+    detail: "The Debrief on the quadratic-gravity Big Bang paper, March 2026",
+    href: "https://thedebrief.org/astronomy/new-research-says-the-big-bang-may-be-linked-to-a-deeper-theory-of-gravity-challenging-past-ideas",
+  },
+  {
+    year: "2026",
+    title: "A new Big Bang theory starts where Einstein's gravity breaks down",
+    detail: "StudyFinds analysis of the quadratic-gravity Big Bang paper, republished by SpaceChatter, November 2026",
+    href: "https://spacechatter.com/2026/11/11/new-big-bang-theory-starts-where-einsteins-gravity-breaks-down/",
   },
   {
     year: "2026",
