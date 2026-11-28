@@ -2,6 +2,45 @@ import { isWritingVisible, removeUnreleasedLinks } from "./writing-release";
 
 export const allWritingPosts = [
   {
+    title: "A Black Hole Is Not Just a Bell: When Does Ringdown Begin?",
+    slug: "when-does-ringdown-begin",
+    path: "/2026/11/27/when-does-ringdown-begin/",
+    type: "post" as const,
+    date: "2026-11-27",
+    html: `<article class="writing-post">
+<p class="writing-dek">When two black holes merge, the remnant rings like a struck bell, and that ringing is how we test whether it is the black hole Einstein's theory predicts. Jahed Abedi and I asked what the horizon itself allows during the first moments of that ringing. The answer changes which tones we should expect to hear, and when.</p>
+<h2>The bell picture</h2>
+<p>Strike a bell and it rings at its own pitches. They are set by its shape and material, not by the hammer. A black hole formed in a merger does something similar. In the last part of the gravitational-wave signal it rings at its <em>quasinormal modes</em>: damped tones whose frequencies and decay rates depend only on its mass and spin. Measure two or more of them, check that they point to the same mass and spin, and you have tested the Kerr solution of general relativity. This is black-hole spectroscopy.</p>
+<p>The longest-lived tone is the fundamental mode. Its overtones die away faster. Because the signal is loudest near its peak, many analyses fit the fundamental mode together with overtones starting close to the moment of merger.</p>
+<p>But a bell rings at its own pitches only after the hammer has left it. While the hammer is still in contact, what you hear is partly the hammer.</p>
+<h2>What the horizon allows</h2>
+<p>Quasinormal modes are defined by a boundary condition: at the horizon, keep only waves that fall in. We asked a simple question about the waves this condition throws away. What does a regular horizon, one that an infalling observer crosses without noticing anything special, require of them?</p>
+<p>For a scalar-like perturbation, asking for bounded derivatives in a frame that is regular at the future horizon rules out outgoing waves that decay more slowly than the surface gravity, <em>&kappa;</em>, the horizon's own natural rate. Asking for smoothness then picks out a ladder of frequencies,</p>
+<p>
+<strong>
+<em>&omega;</em> = <em>m</em>&Omega;<sub>H</sub> &minus; <em>i j &kappa;</em>, &nbsp; <em>j</em> = 1, 2, &hellip;</strong>
+</p>
+<p>where &Omega;<sub>H</sub> is the angular velocity of the horizon. We call these the <em>horizon modes</em>.</p>
+<p>None of this changes the quasinormal-mode spectrum. It matters for the transient. During a merger, the source is still falling through the horizon, and it drives the outside at the horizon frequencies. Each quasinormal mode then has two parts: a driven part that follows the source, and a free part, the bell's own ringing. The free part takes over only once the driving decays faster than the mode itself.</p>
+<p>Here the ordering matters. For a Schwarzschild black hole, and for the dominant <em>&ell;</em> = <em>m</em> = 2 modes of a spinning Kerr black hole, only the fundamental mode decays more slowly than <em>&kappa;</em>. So the fundamental mode separates from the driving early. The overtones decay faster and stay driven until the source is hidden behind the potential barrier that surrounds the black hole. In general, then, overtone amplitudes fitted near the peak of the signal are not the amplitudes of free oscillations.</p>
+<figure class="writing-paper-figure">
+  <a href="/images/writing/ringdown-damping-vs-spin.svg" target="_blank" rel="noreferrer"><picture><source media="(max-width: 640px)" srcset="/images/writing/ringdown-damping-vs-spin-mobile.svg" /><img src="/images/writing/ringdown-damping-vs-spin.svg" alt="Line chart of the damping rate of the five lowest l = m = 2 quasinormal modes of a Kerr black hole, divided by the horizon's surface gravity kappa, against remnant spin from 0 to 0.95. Dashed horizontal lines at 1, 2, 3 and 4 mark the horizon modes. The fundamental mode stays between about 0.36 and 0.45, below the line at 1, for every spin; the first overtone stays between about 1.1 and 1.3, just above it, and the higher overtones lie higher still. A dotted vertical line marks the GW250114 remnant spin of about 0.68." loading="lazy" decoding="async" /></picture></a>
+  <figcaption>Damping rates of the <em>&ell;</em> = <em>m</em> = 2 Kerr quasinormal modes in units of the surface gravity <em>&kappa;</em>, as a function of the remnant spin; dashed lines mark the horizon modes. Only the fundamental mode lies below <em>&kappa;</em>, at every spin. Redrawn from Fig. 3 of the paper, with frequencies computed with the qnm package. A theoretical calculation, not a measurement.</figcaption>
+</figure>
+<h2>A test on GW250114</h2>
+<p>GW250114 is an exceptionally loud binary black-hole merger, observed in January 2025, and loud enough to fit its ringdown with more than one mode. We compared two ringdown models:</p>
+<p>1. the fundamental mode plus its first overtone;<br />2. the fundamental mode plus the first horizon mode, <em>&omega;</em> = 2&Omega;<sub>H</sub> &minus; <em>i&kappa;</em>.</p>
+<p>For start times from 2<em>M</em><sub>f</sub> before to 8<em>M</em><sub>f</sub> after coalescence, where <em>M</em><sub>f</sub> is the mass of the final black hole in geometric units, the data prefer the second model, with Bayes factors between 2 and 30.</p>
+<p>The horizon-mode fit also returns a remnant that is heavier and spins faster than the inspiral predicts. That is what we would expect from nonlinear backreaction: the horizon that emits this mode has not yet settled to its final mass and spin.</p>
+<h2>Still general relativity</h2>
+<p>Is this a hint of new physics? No. We injected waveforms calibrated to numerical relativity, that is, ordinary general relativity, into simulated data without noise, and analysed them in the same way. They reproduce both the preference for the horizon mode and the shift in mass and spin. Both are features of how general relativity rings down. What changes is the bookkeeping: which part of the early signal is the bell, and which part is still the hammer.</p>
+<h2>What this does and does not say</h2>
+<p>It is not a new detection, and it does not point to exotic structure at the horizon. The horizon modes follow from asking an ordinary horizon to be regular.</p>
+<p>The horizon statements are local and are derived for scalar-like perturbations. The comparison on GW250114 is between these two specific two-mode models, over the start times quoted above.</p>
+<p class="writing-closing">What it does say is practical. When overtones are fitted near the peak of a merger signal, their amplitudes should not be read as those of free oscillations. Analyses that rely on early overtones need to account for the driven transient. That matters more as detectors improve and more mergers become loud enough for spectroscopy. The data and analysis scripts are public, so anyone can rerun the comparison. The preprint, written with Jahed Abedi, is <a href="https://arxiv.org/abs/2611.26591">arXiv:2611.26591</a>; the data and scripts are at <a href="https://github.com/jahedabedi/horizon-mode-ringdown-GW250114">github.com/jahedabedi/horizon-mode-ringdown-GW250114</a>.</p>
+</article>`,
+  },
+  {
     title: "A Field That Never Waves, for a Universe That Bounces",
     slug: "giving-the-big-bounce-a-local-description",
     path: "/2026/10/12/giving-the-big-bounce-a-local-description/",

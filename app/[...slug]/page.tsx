@@ -401,6 +401,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const path = `/${slug.join("/")}/`;
   const article = writingPosts.find(post => post.path === path);
   const sharing = {
+    "when-does-ringdown-begin": { description: "Black-hole ringdown, horizon regularity and GW250114: why only the fundamental tone rings freely early, and what that means for overtone fits.", image: "ringdown-social-card", height: 675 },
     "dark-energy-or-a-glitch-in-gravity": { description: "DESI, dark energy and a cosmic glitch: CMB-only predictions, a model-conditioned gravity result, and the tests still needed.", image: "cosmic-glitch-figure-2", height: 840 },
     "what-can-the-primordial-spectrum-tell-us": { description: "How cosmological assumptions affect primordial-spectrum constraints, and how conditional future CMB forecasts could test competing models.", image: "primordial-spectrum-figure-2", height: 1140 },
     "giving-the-big-bounce-a-local-description": { description: "Niayesh Afshordi and Kristina Giesel's local cuscuton representation of the homogeneous loop quantum cosmology bounce, with its assumptions and limits.", image: "lqc-bounce-ellipse", height: 820 },

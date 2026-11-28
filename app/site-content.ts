@@ -720,6 +720,11 @@ export const talksArchiveUrl = "/talks/#historical-talks";
 
 const allRecentUpdates = [
   {
+    date: "November 2026",
+    title: "A Black Hole Is Not Just a Bell: When Does Ringdown Begin?",
+    href: "/2026/11/27/when-does-ringdown-begin/",
+  },
+  {
     date: "October 2026",
     title: "A Field That Never Waves, for a Universe That Bounces",
     href: "/2026/10/12/giving-the-big-bounce-a-local-description/",
