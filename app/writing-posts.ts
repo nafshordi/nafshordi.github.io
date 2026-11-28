@@ -9,6 +9,10 @@ export const allWritingPosts = [
     date: "2026-11-27",
     html: `<article class="writing-post">
 <p class="writing-dek">When two black holes merge, the remnant rings like a struck bell, and that ringing is how we test whether it is the black hole Einstein's theory predicts. Jahed Abedi and I asked what the horizon itself allows during the first moments of that ringing. The answer changes which tones we should expect to hear, and when.</p>
+<figure class="writing-paper-figure">
+  <picture><source media="(max-width: 640px)" srcset="/images/writing/ringdown-bell-illustration-mobile.png" /><img src="/images/writing/ringdown-bell-illustration.png" alt="Illustration on a dark navy background: a large bronze-outlined bell whose clapper is a black hole, a black disk ringed with glowing orange light, hanging just below the bell's mouth, with faint teal circles spreading outward like ripples of sound." loading="lazy" decoding="async" /></picture>
+  <figcaption>Illustration: a black hole as the clapper of a bell. A bell rings with its own tones only after the hammer has left it; a black hole formed in a merger is still being driven by what falls in during the first moments of its ringdown.</figcaption>
+</figure>
 <h2>The bell picture</h2>
 <p>Strike a bell and it rings at its own pitches. They are set by its shape and material, not by the hammer. A black hole formed in a merger does something similar. In the last part of the gravitational-wave signal it rings at its <em>quasinormal modes</em>: damped tones whose frequencies and decay rates depend only on its mass and spin. Measure two or more of them, check that they point to the same mass and spin, and you have tested the Kerr solution of general relativity. This is black-hole spectroscopy.</p>
 <p>The longest-lived tone is the fundamental mode. Its overtones die away faster. Because the signal is loudest near its peak, many analyses fit the fundamental mode together with overtones starting close to the moment of merger.</p>
