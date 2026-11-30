@@ -834,6 +834,12 @@ export const recentMediaCoverage: ReadonlyArray<{
 }> = [
   {
     year: "2026",
+    title: "A Paradox That Still Puzzles Physicists",
+    detail: "Physics Magazine survey of black-hole information researchers for the 50th anniversary of Hawking's information-loss paradox, quoting Niayesh Afshordi on black-hole imaging and gravitational waves as \"one of the few observational routes to quantum gravity\" and citing the Big Mysteries Survey, November 2026",
+    href: "https://physics.aps.org/articles/v19/162",
+  },
+  {
+    year: "2026",
     title: "Was the speed of light different during the Big Bang?",
     detail: "The Mansions of Science interview on Battle of the Big Bang, varying-speed-of-light cosmology, dark energy and other ideas in fundamental physics, November 2026",
     href: "https://www.youtube.com/watch?v=BPHuvzenSuE",
