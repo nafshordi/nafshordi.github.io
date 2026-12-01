@@ -372,7 +372,7 @@ function CvPage() {
   return <>
     <PageHero title="Curriculum vitae"><p>A public, regularly reviewed account of research, appointments, teaching, talks, and service.</p></PageHero>
     <div className="content-page">
-      <p className="notice">Updated 30 November 2026. The short CV is a one-page overview; the full academic CV includes the current group, complete scholarly record, supervision history, and presentations. These public PDFs omit private information.</p>
+      <p className="notice">Updated 1 December 2026. The short CV is a one-page overview; the full academic CV includes the current group, complete scholarly record, supervision history, and presentations. These public PDFs omit private information.</p>
       <div className="cv-downloads">
         <a className="button" href="/downloads/niayesh-afshordi-cv.pdf" target="_blank" rel="noreferrer">Open CV <span>Short public CV · PDF</span></a>
         <a className="button button-outline" href="/downloads/niayesh-afshordi-academic-cv.pdf" target="_blank" rel="noreferrer">Open full CV <span>Long academic CV · PDF</span></a>

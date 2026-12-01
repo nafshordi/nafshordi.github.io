@@ -219,13 +219,6 @@ export const currentPeople: GroupMember[] = [
     profileHref: "https://www.linkedin.com/in/haoye-li-60b22632a/",
   },
   {
-    name: "Shoshauna Gauvin",
-    role: "PhD student",
-    years: "From January 2027",
-    research: "Relativistic quantum information.",
-    destination: "University of Waterloo.",
-  },
-  {
     name: "Robin Oberfrank",
     role: "PhD student",
     years: "Current",
