@@ -336,7 +336,7 @@ function NewsPage() {
           <h3>{year}</h3>
           <ul>{items.map((item) => <li className="news-addition-card" key={item.href}>
             {item.youtubeId ? <a className="news-addition-media" href={item.href} target="_blank" rel="noreferrer"><img src={`https://i.ytimg.com/vi/${item.youtubeId}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" /></a> : item.image ? <a className="news-addition-media" href={item.href} target="_blank" rel="noreferrer"><img src={item.image} alt="" loading="lazy" decoding="async" /></a> : null}
-            <div><a href={item.href} target="_blank" rel="noreferrer">{item.title} ↗</a><span>{item.detail}</span></div>
+            <div><a href={item.href} target="_blank" rel="noreferrer">{item.title} ↗</a><span>{item.detail}</span>{item.items ? <ul className="news-addition-items">{item.items.map((paper) => <li key={paper.href}>{paper.text} (<a href={paper.href} target="_blank" rel="noreferrer">{paper.label}</a>)</li>)}</ul> : null}</div>
           </li>)}</ul>
         </div>)}
       </section>

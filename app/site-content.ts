@@ -824,12 +824,20 @@ export const externalProfiles = [
 
 export const recentMediaCoverage: ReadonlyArray<{
   year: string; title: string; detail: string; href: string; image?: string; youtubeId?: string;
+  items?: ReadonlyArray<{ text: string; href: string; label: string }>;
 }> = [
   {
     year: "2026",
     title: "Four November preprints: evolving dark energy, a cuscuton fifth force, and galaxies' host halos",
-    detail: "New preprints first-authored by Eleanna Kolonia (with Harrison (Haoye) Li and Hanyu Zhang), Aliv Sahoo (with Fatima Abbasi and Jake McNaughton), Adam Smith (with Ilaria Andrei and Maria Mylova) and Alice Chen (with Camille Avestruz and Yen-Ting Lin): DESI's preference for evolving dark energy survives rescaled error bars; a fast-scrambling clock replaces de Sitter space with a slowly evolving vacuum that acts as dark energy; the non-propagating cuscuton still mediates a fifth force; and machine learning identifies central galaxies and their host halo masses from their neighbours. Full author lists and manuscripts are on Papers.",
+    detail: "New preprints with students and collaborators:",
     href: "/publications/#paper-2611.24803",
+    image: "/images/news/four-november-preprints.png",
+    items: [
+      { text: "Eleanna Kolonia, Harrison (Haoye) Li and Hanyu Zhang: DESI's preference for evolving dark energy survives rescaled error bars", href: "https://arxiv.org/abs/2611.13829", label: "arXiv:2611.13829" },
+      { text: "Aliv Sahoo, Fatima Abbasi and Jake McNaughton: fast-scrambling cosmology, in which a time limit on de Sitter space makes the vacuum evolve slowly, like dark energy", href: "https://arxiv.org/abs/2611.13100", label: "arXiv:2611.13100" },
+      { text: "Adam Smith, Ilaria Andrei and Maria Mylova: a cuscuton fifth force from a field that does not propagate", href: "https://arxiv.org/abs/2611.01228", label: "arXiv:2611.01228" },
+      { text: "Alice Chen, Camille Avestruz and Yen-Ting Lin: machine learning identifies central galaxies and their host halo masses from their neighbours", href: "https://arxiv.org/abs/2611.24803", label: "arXiv:2611.24803" },
+    ],
   },
   {
     year: "2026",
