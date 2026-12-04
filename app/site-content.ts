@@ -829,7 +829,7 @@ export const recentMediaCoverage: ReadonlyArray<{
   {
     year: "2026",
     title: "Four November preprints: evolving dark energy, a cuscuton fifth force, and galaxies' host halos",
-    detail: "New preprints with students and collaborators:",
+    detail: "With students and collaborators:",
     href: "/publications/#paper-2611.24803",
     image: "/images/news/four-november-preprints.png",
     items: [
