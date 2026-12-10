@@ -795,6 +795,7 @@ export const battleOfBigBang = {
     { label: "Popular Science Books", href: "https://popsciencebooks.blogspot.com/2025/06/battle-of-big-bang-niayesh-afshordi-and.html" },
   ],
   interviews: [
+    { date: "December 9, 2026", title: "Battle of the Black Holes: Penrose vs Hawking — Phil Halper (Skydivephil), with Nick Warner", href: "https://www.youtube.com/watch?v=w8X2GdLhb_k" },
     { date: "November 20, 2026", title: "Was the speed of light different during the Big Bang? — The Mansions of Science", href: "https://www.youtube.com/watch?v=BPHuvzenSuE" },
     { date: "October 13, 2026", title: "PBS Books Uncovered — Popular Science: From Cosmic Origins to Everyday Discovery", href: "https://www.youtube.com/watch?v=VghD7dPKNao" },
     { date: "June 2026", title: "Audiobook Preview — Google Play Books", href: "https://www.youtube.com/watch?v=ybBwC_Nd1rc&t=2113s" },
@@ -826,6 +827,13 @@ export const recentMediaCoverage: ReadonlyArray<{
   year: string; title: string; detail: string; href: string; image?: string; youtubeId?: string;
   items?: ReadonlyArray<{ text: string; href: string; label: string }>;
 }> = [
+  {
+    year: "2026",
+    title: "Battle of the Black Holes: Penrose vs Hawking",
+    detail: "Phil Halper's YouTube conversation with Niayesh Afshordi and Nick Warner on the black-hole information paradox: the arguments of Penrose, Unruh and Wald that information loss need not be a problem, fuzzballs and remnants, what three surveys of physicists show, and how LISA and the next-generation Event Horizon Telescope might help settle the debate. December 2026",
+    href: "https://www.youtube.com/watch?v=w8X2GdLhb_k",
+    youtubeId: "w8X2GdLhb_k",
+  },
   {
     year: "2026",
     title: "Four November preprints: evolving dark energy, a cuscuton fifth force, and galaxies' host halos",
