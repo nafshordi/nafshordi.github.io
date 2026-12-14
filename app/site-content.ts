@@ -279,6 +279,13 @@ export const currentPeople: GroupMember[] = [
     research: "High-redshift black holes: are they too large compared with theoretical predictions?",
     destination: "University of Waterloo.",
   },
+  {
+    name: "Shuning Liu",
+    role: "Undergraduate researcher",
+    years: "Winter 2027",
+    research: "Anatomy of a merger; co-supervised with Mike Hudson.",
+    destination: "University of Waterloo.",
+  },
 ];
 
 const cvAlumniAdditions: GroupMember[] = [
