@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27",
-  "total_count": 167,
+  "generated_at": "2026-12-21",
+  "total_count": 168,
   "arxiv_author_result_count": 156,
   "arxiv_author_result_count_checked_at": "2026-10-30",
   "source_provenance": {
@@ -51,9 +51,44 @@
         "https://arxiv.org/abs/2611.13100"
       ]
     },
-    "note": "The 2026-09-22 baseline was supplemented by four directly verified arXiv preprints through 2026-10-09. All 156 arXiv author-record identifiers were cross-checked on 2026-10-30 without reimporting older metadata. Google Scholar is linked for discovery and citation counts and was manually cross-checked on the date above, but is not imported automatically because it has no supported public API and its result rows are not a deduplicated publication record."
+    "note": "The 2026-09-22 baseline was supplemented by four directly verified arXiv preprints through 2026-10-09. All 156 arXiv author-record identifiers were cross-checked on 2026-10-30 without reimporting older metadata. Google Scholar is linked for discovery and citation counts and was manually cross-checked on the date above, but is not imported automatically because it has no supported public API and its result rows are not a deduplicated publication record.",
+    "targeted_additions_2026_12": {
+      "checked_at": "2026-12-21",
+      "method": "One preprint verified against its arXiv abstract page; existing records retained.",
+      "urls": [
+        "https://arxiv.org/abs/2612.29383"
+      ]
+    }
   },
   "publications": [
+    {
+      "title": "From renormalization group flows to inflation in quadratic gravity",
+      "authors": [
+        "Carlos Pastor-Marcos",
+        "Niayesh Afshordi"
+      ],
+      "publication_date": null,
+      "arxiv_submitted_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "year": 2026,
+      "publication_type": "preprint",
+      "journal": null,
+      "arxiv_id": "2612.29383",
+      "arxiv_url": "https://arxiv.org/abs/2612.29383",
+      "doi": null,
+      "doi_url": null,
+      "categories": [
+        "gr-qc",
+        "astro-ph.CO",
+        "hep-th"
+      ],
+      "sources": [
+        "arXiv"
+      ],
+      "date": "2026-12-17",
+      "status": "preprint",
+      "url": "https://arxiv.org/abs/2612.29383"
+    },
     {
       "title": "Which black hole modes ring freely? Horizon regularity, the forced ringdown transient, and GW250114",
       "authors": [

@@ -659,6 +659,12 @@ export const currentMembers = currentPeople.map((member) => member.name);
 
 export const recentTalks = [
   {
+    date: "December 21, 2026",
+    title: "Is dark energy evolving, or is gravity glitching?",
+    venue: "Mathematical Physics Seminar (online) · Bilkent University, Ankara, Türkiye",
+    href: "/talks/dark-energy-cosmic-glitch-bilkent-2026.pdf",
+  },
+  {
     date: "November 5, 2026",
     title: "Scrambled Spacetime: Qubits, black holes, and the speed of causality",
     venue: "Qiskit Fall Fest 2026 · University of Waterloo (B1 271)",
@@ -786,9 +792,13 @@ export const battleOfBigBang = {
     { label: "Audiobook details", href: "https://rbmediaglobal.com/audiobook/9798318515187/" },
     { label: "Spanish edition — Qué hubo antes del Big Bang", href: "https://editorialpinolia.es/libro/que-hubo-antes-del-big-bang" },
     { label: "Polish edition — Bitwa o Wielki Wybuch", href: "https://helion.pl/ksiazki/bitwa-o-wielki-wybuch-jak-naprawde-powstal-wszechswiat-niayesh-afshordi-phil-halper%2Cbiwiwy.htm" },
+    { label: "Korean edition — 빅뱅 전쟁", href: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409115085" },
   ],
-  translationUpdates: ["Korean", "Chinese", "Czech", "Hungarian", "Persian"],
+  translationUpdates: ["Chinese", "Czech", "Hungarian", "Persian"],
   reviews: [
+    { label: "Segye Ilbo (in Korean) — 138억살 우주도 전생이 있을까 (December 19, 2026)", href: "https://www.segye.com/newsView/20261217515836" },
+    { label: "Hankyung (in Korean) — 빅뱅이 우주의 시작이 아니라면 (December 18, 2026)", href: "https://www.hankyung.com/article/2026121894021" },
+    { label: "Hankyoreh (in Korean) — ‘빅뱅’ 너머, 우주의 기원을 좇는 탐험가들 (December 18, 2026)", href: "https://m.news.nate.com/view/20261218n01873" },
     { label: "PBS Books — Uncovered: Popular Science, with Niayesh Afshordi and Phil Halper (October 13, 2026)", href: "https://www.pbsbooks.org/event/popular-science-from-cosmic-origins-to-everyday-discovery-uncovered/" },
     { label: "The Wall Street Journal review — A Question of Origins", href: "https://www.wsj.com/public/resources/documents/e3nmpymJpO50ZWvNOXUk-WSJNewsPaper-8-7-2025.pdf" },
     { label: "The Wall Street Journal — Five Best: Cosmic Origins and Endings (publisher excerpt)", href: "https://press.uchicago.edu/ucp/books/book/chicago/B/bo244963115.html" },
@@ -836,10 +846,29 @@ export const recentMediaCoverage: ReadonlyArray<{
 }> = [
   {
     year: "2026",
+    title: "빅뱅 전쟁 — Korean edition now available",
+    detail: "Gimm-Young Publishers published the Korean edition of Battle of the Big Bang, translated by 박초월, on December 9, 2026. Reviews in the Korean press:",
+    href: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409115085",
+    image: "/images/news/bbang-jeonjaeng-korean-cover.jpg",
+    items: [
+      { text: "Segye Ilbo, December 19", href: "https://www.segye.com/newsView/20261217515836", label: "138억살 우주도 전생이 있을까" },
+      { text: "Hankyung, December 18", href: "https://www.hankyung.com/article/2026121894021", label: "빅뱅이 우주의 시작이 아니라면" },
+      { text: "Hankyoreh, December 18", href: "https://m.news.nate.com/view/20261218n01873", label: "‘빅뱅’ 너머, 우주의 기원을 좇는 탐험가들" },
+    ],
+  },
+  {
+    year: "2026",
     title: "Battle of the Black Holes: Penrose vs Hawking",
     detail: "Phil Halper's YouTube conversation with Niayesh Afshordi and Nick Warner on the black-hole information paradox: the arguments of Penrose, Unruh and Wald that information loss need not be a problem, fuzzballs and remnants, what three surveys of physicists show, and how LISA and the next-generation Event Horizon Telescope might help settle the debate. December 2026",
     href: "https://www.youtube.com/watch?v=w8X2GdLhb_k",
     youtubeId: "w8X2GdLhb_k",
+  },
+  {
+    year: "2026",
+    title: "When Does a Black Hole Begin to Ring? Horizon Modes and GW250114",
+    detail: "Jahed Abedi's four-minute explainer of his paper with Niayesh Afshordi (arXiv:2611.26591): why the source still falling through the horizon drives the early ringdown, so that overtones fitted near the peak of a signal such as GW250114 are not yet free oscillations. December 2026",
+    href: "https://www.youtube.com/watch?v=fZHeBd1TluI",
+    youtubeId: "fZHeBd1TluI",
   },
   {
     year: "2026",
@@ -923,6 +952,12 @@ export const recentMediaCoverage: ReadonlyArray<{
     detail: "Editorial Pinolia published the Spanish edition of Battle of the Big Bang on September 29, 2026.",
     href: "https://editorialpinolia.es/libro/que-hubo-antes-del-big-bang",
     image: "/images/news/que-hubo-antes-del-big-bang-cover.jpg",
+  },
+  {
+    year: "2026",
+    title: "Most Physicists Don't Agree on Most Things",
+    detail: "FQxI feature by Gabe Fitzpatrick on the Big Mysteries Survey of 1,675 physicists, with Niayesh Afshordi, August 2026",
+    href: "https://qspace.fqxi.org/news/165326/most-physicists-dont-agree-on-most-things",
   },
   {
     year: "2026",
