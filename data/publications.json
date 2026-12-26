@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21",
-  "total_count": 168,
+  "generated_at": "2026-12-26",
+  "total_count": 169,
   "arxiv_author_result_count": 156,
   "arxiv_author_result_count_checked_at": "2026-10-30",
   "source_provenance": {
@@ -53,14 +53,46 @@
     },
     "note": "The 2026-09-22 baseline was supplemented by four directly verified arXiv preprints through 2026-10-09. All 156 arXiv author-record identifiers were cross-checked on 2026-10-30 without reimporting older metadata. Google Scholar is linked for discovery and citation counts and was manually cross-checked on the date above, but is not imported automatically because it has no supported public API and its result rows are not a deduplicated publication record.",
     "targeted_additions_2026_12": {
-      "checked_at": "2026-12-21",
-      "method": "One preprint verified against its arXiv abstract page; existing records retained.",
+      "checked_at": "2026-12-26",
+      "method": "Two preprints verified against their arXiv records (2612.37854 also against INSPIRE author 1023532); existing records retained.",
       "urls": [
+        "https://arxiv.org/abs/2612.37854",
         "https://arxiv.org/abs/2612.29383"
       ]
     }
   },
   "publications": [
+    {
+      "title": "Massive Vacuum Fluctuations and Low-Frequency Metric Noise",
+      "authors": [
+        "Niayesh Afshordi",
+        "Laurent Freidel",
+        "Gero von Gersdorff",
+        "Robin Oberfrank"
+      ],
+      "publication_date": null,
+      "arxiv_submitted_date": "2026-12-22",
+      "updated_date": "2026-12-22",
+      "year": 2026,
+      "publication_type": "preprint",
+      "journal": null,
+      "arxiv_id": "2612.37854",
+      "arxiv_url": "https://arxiv.org/abs/2612.37854",
+      "doi": null,
+      "doi_url": null,
+      "categories": [
+        "hep-th",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "sources": [
+        "INSPIRE",
+        "arXiv"
+      ],
+      "date": "2026-12-22",
+      "status": "preprint",
+      "url": "https://arxiv.org/abs/2612.37854"
+    },
     {
       "title": "From renormalization group flows to inflation in quadratic gravity",
       "authors": [

@@ -849,6 +849,19 @@ export const recentMediaCoverage: ReadonlyArray<{
 }> = [
   {
     year: "2026",
+    title: "Four December preprints: vacuum noise, inflation, entanglement, and compact objects",
+    detail: "From our group and collaborators:",
+    href: "/publications/#paper-2612.37854",
+    image: "/images/news/four-december-preprints.png",
+    items: [
+      { text: "Niayesh Afshordi, Laurent Freidel, Gero von Gersdorff and Robin Oberfrank: vacuum fluctuations of a free massive field add no noise to an interferometer below twice the particle's Compton frequency", href: "https://arxiv.org/abs/2612.37854", label: "arXiv:2612.37854" },
+      { text: "Carlos Pastor-Marcos and Niayesh Afshordi: an exact map from the renormalization-group flows of quadratic gravity to the predictions of inflation", href: "https://arxiv.org/abs/2612.29383", label: "arXiv:2612.29383" },
+      { text: "Ruolin Liu and Fil Simovic: how quadratic corrections to gravity change holographic entanglement entropy", href: "https://arxiv.org/abs/2612.39470", label: "arXiv:2612.39470" },
+      { text: "Shokoufe Faraji and Samir Mathur: why the metric just outside an extremely compact object may turn chaotic, as conjectured near the Big Bang", href: "https://arxiv.org/abs/2612.33604", label: "arXiv:2612.33604" },
+    ],
+  },
+  {
+    year: "2026",
     title: "빅뱅 전쟁 — Korean edition now available",
     detail: "Gimm-Young Publishers published the Korean edition of Battle of the Big Bang, translated by 박초월, on December 9, 2026. Reviews in the Korean press:",
     href: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409115085",
