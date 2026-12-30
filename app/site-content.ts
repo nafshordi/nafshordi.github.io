@@ -657,6 +657,31 @@ export const alumniPeople: GroupMember[] = [
 
 export const currentMembers = currentPeople.map((member) => member.name);
 
+// Public events only. After each one: remove it here and add it to recentTalks (or to the media lists) once verified.
+export const upcomingEvents: ReadonlyArray<{ date: string; title: string; venue: string; href: string; linkLabel: string }> = [
+  {
+    date: "January 12, 2027",
+    title: "When AI Changes What We Want: Stability and Agency in Adaptive Learning Systems",
+    venue: "Joint Mathematics Meetings 2027, AMS Special Session on Mathematical Foundations of AI and Machine Learning · McCormick Place, Chicago (S-501a, 4:00–4:30 PM Central)",
+    href: "https://jointmathematicsmeetings.org/meetings/national/jmm2027/jmm2027-program",
+    linkLabel: "Program",
+  },
+  {
+    date: "January 20, 2027",
+    title: "Battle of the Big Bang: Can we push science beyond its limits?",
+    venue: "The Curious Cup · The Jazz Room, 59 King Street North, Waterloo (6:30–8:30 PM)",
+    href: "https://www.eventbrite.com/e/battle-of-the-big-bang-can-we-push-science-beyond-its-limits-tickets-2006818714798",
+    linkLabel: "Tickets",
+  },
+  {
+    date: "January 28, 2027",
+    title: "Was the Big Bang Really the Beginning?",
+    venue: "Live conversation and audience questions with Finding Gnosis · YouTube (4 PM Toronto, 9 PM UK)",
+    href: "https://www.youtube.com/watch?v=Xgj-WPYta0c",
+    linkLabel: "Watch live",
+  },
+];
+
 export const recentTalks = [
   {
     date: "December 21, 2026",

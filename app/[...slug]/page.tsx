@@ -13,6 +13,7 @@ import {
   externalProfiles,
   recentMediaCoverage,
   recentTalks,
+  upcomingEvents,
   researchFeatures,
   talksArchiveUrl,
 } from "../site-content";
@@ -265,6 +266,10 @@ function TalksPage() {
   return <>
     <PageHero title="Talks & outreach"><p>Lectures, seminars, interviews, writing, and public conversation about cosmology and fundamental physics.</p></PageHero>
     <div className="content-page">
+      {upcomingEvents.length ? <>
+        <h2>Upcoming events</h2>
+        <ul className="talk-archive-list talk-recent-list">{upcomingEvents.map((event) => <li className="talk-archive-entry" key={event.href}><time>{event.date}</time><div><a href={event.href} target="_blank" rel="noreferrer" aria-label={`${event.linkLabel}: ${event.title}`}>{event.title} ↗</a><p>{event.venue}</p><span className="talk-file-type">{event.linkLabel}</span></div></li>)}</ul>
+      </> : null}
       <h2>Recent talks</h2>
       <p className="notice">Recent entries link to the relevant event page or presentation deck.</p>
       <ul className="talk-archive-list talk-recent-list">{recentTalks.map((talk) => <li className="talk-archive-entry" key={talk.href}><time>{talk.date}</time><div><a href={talk.href} target="_blank" rel="noreferrer" aria-label={`Open ${talk.linkLabel?.toLowerCase() ?? "PDF deck"} for ${talk.title}`}>{talk.title} ↗</a><p>{talk.venue}</p><span className="talk-file-type">{talk.linkLabel ?? "PDF deck"}</span></div></li>)}</ul>
